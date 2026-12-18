@@ -28,6 +28,7 @@
 - `docs/changes/miku-pages-stage.json`、`docs/miku/preview-pages-plugins.png`、`docs/miku/preview-pages-marketplace.png`、`docs/miku/preview-pages-automation.png`、`docs/miku/preview-pages-context.png` —— 全应用页面扩展的变更记录与脱敏预览。
 - `docs/changes/miku-nav-aux-polish.json`、`docs/miku/preview-nav-light.png`、`docs/miku/preview-nav-dark.png` —— 本轮新增变更记录与干净测试宿主生成的对话导航预览。
 - `docs/changes/miku-narrow-palette.json`、`docs/miku/preview-data-palette.png`、`docs/miku/preview-narrow-light-390.png`、`docs/miku/preview-narrow-dark-390.png`、`docs/miku/preview-narrow-light-560.png` —— 本轮新增变更记录与干净测试宿主生成的预览。
+- `scripts/release/dist-branch.mjs`、`package-lock.json`、`README.md`、`README.en.md` —— 发布后的安装与展示收尾：新增顶部主视觉、语言与详细文档入口、源码构建和 `dsh plugin ... add file:<绝对路径>` 本地安装步骤；锁文件根包名与版本同步为 `dsh-miku-style` 0.1.0。`dist-branch.mjs` 增加 `--branch-only`，只生成并（与 `--push` 同用时）推送仅含 npm 包内容的孤立 `dist` 分支，不创建或移动 `v*` tag，供 `dsh plugin --profile web add akkomylove/dsh-miku-style#dist` 直接安装；默认发布流程仍保持移动 tag 并推送 tag 的行为。
 - `locale/`、`package.json`、`cordis.patch.yml` —— 包名 `dsh-miku-style`、入口 id `ui-skin-miku-style` 与中文名。
 
 本机读取过的状态：`dsh-claude-style` 已停用但仍在 profile 中；`dsh-miku-style` 启用，配置为 `brand: miku`、`username: AKKO`、`sodium: on`，字体偏好已经通过外观设置切到新的 `miku` 预设；角色包偏好为 `{"id":"miku","size":100,"sound":false,"routes":{},"pools":{},"clips":{}}`。切换回 Claude Style 时，只要停用本包并重新启用旧主题即可。

@@ -39,7 +39,15 @@ This package is a fork of [dsh-claude-style](https://github.com/Nwflower/dsh-cla
 
 ## Install
 
-The repository is distributed as GitHub source and is not yet published to npm. Node.js and npm are required:
+The recommended installation uses the prebuilt `dist` branch on GitHub, so no clone or local build is needed. The example `web` can be replaced by your own profile name (the desktop client usually uses `desktop`):
+
+```bash
+dsh plugin --profile web add akkomylove/dsh-miku-style#dist
+```
+
+Restart DeepSeek Harness after installation, then follow the steps below to pick the theme style.
+
+The package is not yet published to npm. You can also build from source and install the checkout; Node.js and npm are required:
 
 ```bash
 git clone https://github.com/akkomylove/dsh-miku-style.git
@@ -48,7 +56,7 @@ npm install
 npm run build
 ```
 
-After the build, install this checkout into your DSH profile with the bundled plugin command. Replace the value after `file:` with the absolute path to the checkout, using `/` as the separator; on Windows, for example, `file:C:/Users/you/dsh-miku-style`. The example `web` can be replaced by your own profile name (the desktop client usually uses `desktop`):
+After the build, install this checkout into your DSH profile with the bundled plugin command. Replace the value after `file:` with the absolute path to the checkout, using `/` as the separator; on Windows, for example, `file:C:/Users/you/dsh-miku-style`:
 
 ```bash
 dsh plugin --profile web add file:<absolute-path-to-checkout>

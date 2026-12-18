@@ -39,7 +39,15 @@ MIKU / 39 · 电子歌姬的桌面舞台
 
 ## 安装
 
-仓库目前以 GitHub 源码分发，尚未发布到 npm。需要 Node.js 与 npm：
+推荐直接从 GitHub 的预构建 `dist` 分支安装，无需克隆仓库或本地构建。示例中的 `web` 可换成自己的 profile 名（桌面客户端通常是 `desktop`）：
+
+```bash
+dsh plugin --profile web add akkomylove/dsh-miku-style#dist
+```
+
+安装后重启 DeepSeek Harness，再按下面的步骤选择主题风格。
+
+仓库尚未发布到 npm。也可以从源码构建后安装，需要 Node.js 与 npm：
 
 ```bash
 git clone https://github.com/akkomylove/dsh-miku-style.git
@@ -48,7 +56,7 @@ npm install
 npm run build
 ```
 
-构建完成后，用 DSH 自带的插件命令把本仓库装进你使用的 profile。把 `file:` 后面替换为本机仓库的绝对路径，路径分隔符使用 `/`；Windows 例如 `file:C:/Users/you/dsh-miku-style`。示例中的 `web` 也可换成自己的 profile 名（桌面客户端通常是 `desktop`）：
+构建完成后，用 DSH 自带的插件命令把本仓库装进你使用的 profile。把 `file:` 后面替换为本机仓库的绝对路径，路径分隔符使用 `/`；Windows 例如 `file:C:/Users/you/dsh-miku-style`：
 
 ```bash
 dsh plugin --profile web add file:<仓库的绝对路径>

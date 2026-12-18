@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "improvements",
+  "order": 11,
+  "external": true,
+  "zh": "提供 GitHub 预构建 dist 分支的直接安装入口，README 推荐一条 dsh plugin 命令即可安装，无需克隆仓库或本地构建；dist-branch 发布脚本新增只发布安装分支的模式，保持默认发布流程不变。",
+  "en": "Provide a direct GitHub install path from the prebuilt dist branch, with a single dsh plugin command in the README and no clone or local build required. The dist-branch release script gains a branch-only mode while keeping the default release flow unchanged."
+}
