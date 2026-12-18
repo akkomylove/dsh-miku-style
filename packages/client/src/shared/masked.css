@@ -3,6 +3,18 @@
 body[data-dsh-claude-style] {
   --dsh-claude-mask-claude-mark: var(--dsh-claude-image-claude-mark) center / contain no-repeat;
   --dsh-claude-mask-claude-word: var(--dsh-claude-image-claude-word) center / contain no-repeat;
+  --dsh-claude-mask-miku-mark: var(--dsh-claude-image-miku-mark) center / contain no-repeat;
+  --dsh-claude-mask-miku-word: var(--dsh-claude-image-miku-word) center / contain no-repeat;
+}
+body[data-dsh-claude-style][data-dsh-claude-brand="claude"] {
+  --dsh-claude-brand-mask-mark: var(--dsh-claude-image-claude-mark) center / contain no-repeat;
+  --dsh-claude-brand-mask-word: var(--dsh-claude-image-claude-word) center / contain no-repeat;
+  --dsh-claude-brand-hero-mark: var(--dsh-claude-image-claude-mark-clay);
+}
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] {
+  --dsh-claude-brand-mask-mark: var(--dsh-claude-image-miku-mark) center / contain no-repeat;
+  --dsh-claude-brand-mask-word: var(--dsh-claude-image-miku-word) center / contain no-repeat;
+  --dsh-claude-brand-hero-mark: var(--dsh-claude-image-miku-mark);
 }
 body[data-dsh-claude-style] .dsh-claude-masked-mark {
   -webkit-mask: var(--dsh-claude-mask-claude-mark);

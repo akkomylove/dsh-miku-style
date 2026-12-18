@@ -1,5 +1,5 @@
 import { observeMatches, subscribeMutations } from '@dsh-claude-style/engine/bus'
-import { BRAND_ATTR, BRAND_CLAUDE, CUSTOM_MARK_ATTR, CUSTOM_WORD_ATTR } from '../../constants'
+import { BRAND_ATTR, BRAND_CLAUDE, BRAND_MIKU, CUSTOM_MARK_ATTR, CUSTOM_WORD_ATTR } from '../../constants'
 import { heldWrites } from '../../shared/held-writes'
 
 /**
@@ -33,10 +33,10 @@ export function installBrandSlots() {
     { seats: observeMatches<HTMLElement>(MARK_SEATS, rederive), givesWay: () => body.hasAttribute(CUSTOM_MARK_ATTR) },
     { seats: observeMatches<HTMLElement>(WORD_SEAT, rederive), givesWay: () => body.hasAttribute(CUSTOM_WORD_ATTR) },
     // The hero's art is the host's own, drawn for the DeepSeek brand; the Claude
-    // brand paints the hitbox's mark and keeps nothing of the host's there.
+    // and Miku brands paint the hitbox's mark and keep nothing of the host's there.
     {
       seats: observeMatches<HTMLElement>(HERO_SEAT, rederive),
-      givesWay: () => body.hasAttribute(CUSTOM_MARK_ATTR) || body.getAttribute(BRAND_ATTR) === BRAND_CLAUDE,
+      givesWay: () => body.hasAttribute(CUSTOM_MARK_ATTR) || body.getAttribute(BRAND_ATTR) === BRAND_CLAUDE || body.getAttribute(BRAND_ATTR) === BRAND_MIKU,
     },
   ]
 

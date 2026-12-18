@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "new",
+  "order": 6,
+  "external": true,
+  "zh": "将初音未来的回合导航轨改为水青到洋红的歌单刻度并补上悬停光晕，消息操作行改成水青玻璃键且保留删除的错误色，回退与版本历史弹窗、吉祥物余额气泡、角色工坊和工作室统一为水青玻璃、双马尾渐变顶线与等宽读数。",
+  "en": "Turn the Hatsune Miku turn rail into an aqua-to-magenta setlist with a hover glow, restyle message action buttons as aqua-glass keys while keeping delete in the host error colour, and bring rewind and revision-history dialogs, the mascot balance bubble, the character workshop and the studio into the same glass, twin-tail crest and monospaced figures."
+}

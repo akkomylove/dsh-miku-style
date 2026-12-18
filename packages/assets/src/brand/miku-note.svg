@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="HATSUNE MIKU musical note">
+  <title>HATSUNE MIKU musical note</title>
+  <g stroke="#073f46" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M9.2 6.2v10.2M16.6 4.3v9.7" fill="none" stroke-width="2.1"/>
+    <path d="M9.2 5.6L17.4 3.7v2.9L9.2 8.5z" fill="#e12885" stroke-width="1.2"/>
+    <ellipse cx="7.2" cy="17.3" rx="3.1" ry="2.25" transform="rotate(-18 7.2 17.3)" fill="#39c5bb" stroke-width="1.35"/>
+    <ellipse cx="14.6" cy="15.1" rx="3.1" ry="2.25" transform="rotate(-18 14.6 15.1)" fill="#39c5bb" stroke-width="1.35"/>
+    <path d="M5.5 16.5c.5-.5 1.1-.7 1.8-.7M12.9 14.3c.5-.5 1.1-.7 1.8-.7" fill="none" stroke="#b8fff7" stroke-width=".85"/>
+  </g>
+</svg>

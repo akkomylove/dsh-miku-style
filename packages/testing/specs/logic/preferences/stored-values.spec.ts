@@ -11,9 +11,9 @@ import { expect, test } from 'vitest'
 import fc from 'fast-check'
 import { resolveMascot } from '@dsh-claude-style/client/pure'
 import {
-  BRAND_CLAUDE, BRAND_DEEPSEEK, BRAND_DEEPSEEK_LEGACY, BRAND_INK_ORIGINAL, BRAND_INK_TEXT, BRAND_NAME_MAX,
+  BRAND_CLAUDE, BRAND_DEEPSEEK, BRAND_DEEPSEEK_LEGACY, BRAND_INK_ORIGINAL, BRAND_INK_TEXT, BRAND_MIKU, BRAND_NAME_MAX,
   CHAT_ANIMATIONS_OFF, CONTEXT_DISPLAY_PIE, CONTEXT_DISPLAY_RING, CONTEXT_RAMP_MODE_CLASSIC, CONTEXT_RAMP_MODE_CUSTOM, CONTEXT_RAMP_MODE_DEFAULT,
-  MASCOT_CRAB, MASCOT_DEEPY, MASCOT_OFF, ONGOING_INDICATOR_BREATHE, ONGOING_INDICATOR_RING, ONGOING_INDICATOR_SHIMMER, ONGOING_SIDE_LEFT, ONGOING_SIDE_RIGHT, PREFS, PREF_DEFAULTS,
+  MASCOT_CRAB, MASCOT_DEEPY, MASCOT_OFF, MASCOT_PACK, ONGOING_INDICATOR_BREATHE, ONGOING_INDICATOR_RING, ONGOING_INDICATOR_SHIMMER, ONGOING_SIDE_LEFT, ONGOING_SIDE_RIGHT, PREFS, PREF_DEFAULTS,
   PALETTE_PRESETS, PANEL_ID_MAX, PLUGINS_PANEL_ID, PROVIDER_ID_MAX, QUICK_PROVIDERS_MAX, SIDEBAR_HIDDEN_MAX, STATS_POSITION_FOOTER, STATS_POSITION_INLINE, STATS_POSITION_OFF, STATUS_MOTION_WASH,
   TURN_NAV_POSITION_LEFT_CENTER, TURN_NAV_POSITION_LEFT_TOP, TURN_NAV_POSITION_RIGHT_CENTER, USERNAME_MAX, clampPrefs,
 } from '@dsh-claude-style/contracts/prefs'
@@ -106,10 +106,12 @@ test('the caret switch reads the retired explicit-moves tier as on', () => {
   expect(clampPrefs({ caretMotion: 'move' }).caretMotion).toBe(PREF_DEFAULTS.caretMotion)
 })
 
-test('the brand stored under its earlier name lands on its choice, anything else on Claude', () => {
+test('the brand stored under its earlier name lands on its choice, anything else on the theme default', () => {
   expect(clampPrefs({ brand: BRAND_DEEPSEEK }).brand).toBe(BRAND_DEEPSEEK)
   expect(clampPrefs({ brand: BRAND_DEEPSEEK_LEGACY }).brand).toBe(BRAND_DEEPSEEK)
-  expect(clampPrefs({ brand: 'anthropic' }).brand).toBe(BRAND_CLAUDE)
+  expect(clampPrefs({ brand: BRAND_CLAUDE }).brand).toBe(BRAND_CLAUDE)
+  expect(clampPrefs({ brand: BRAND_MIKU }).brand).toBe(BRAND_MIKU)
+  expect(clampPrefs({ brand: 'anthropic' }).brand).toBe(BRAND_MIKU)
 })
 
 test('the hover-open preference takes its earlier boolean shape', () => {
@@ -175,12 +177,13 @@ test('a stored accent moves into the custom scheme, keeping its colour, and the 
   expect(migrated.customAccent).toBe('')
   expect(migrated.paletteColors).toBe('custom')
   expect(migrated.brandAccent).toBe('')
-  expect(migrated.paletteSchemes.map(entry => parsePaletteScheme(entry, PALETTE_PRESETS))).toEqual([{ id: 'custom', name: '', base: 'claude', accent: '#1a7f5a' }])
+  expect(migrated.paletteSchemes.map(entry => parsePaletteScheme(entry, PALETTE_PRESETS))).toEqual([{ id: 'custom', name: '', base: 'miku', accent: '#1a7f5a' }])
   expect(clampPrefs({ brandAccent: '#abc' }).paletteSchemes).toEqual([])
   expect(clampPrefs({ brandAccent: 'red' }).paletteSchemes).toEqual([])
   expect(clampPrefs({}).paletteColors).toBe('brand')
   expect(clampPrefs({ paletteColors: 'claude' }).paletteColors).toBe('claude')
   expect(clampPrefs({ paletteColors: 'deepseek' }).paletteColors).toBe('deepseek')
+  expect(clampPrefs({ paletteColors: 'miku' }).paletteColors).toBe('miku')
 })
 
 test('the custom images keep their own colours unless the text colour is chosen', () => {
@@ -189,9 +192,10 @@ test('the custom images keep their own colours unless the text colour is chosen'
   expect(clampPrefs({ brandInk: 'mono' }).brandInk).toBe(BRAND_INK_ORIGINAL)
 })
 
-test('"follow the brand" puts the crab under Claude and Deepy under DeepSeek; a fixed choice stands', () => {
+test('"follow the brand" puts the crab under Claude, Deepy under DeepSeek and the pack under Miku; a fixed choice stands', () => {
   expect(resolveMascot(clampPrefs({ brand: BRAND_CLAUDE }))).toBe(MASCOT_CRAB)
   expect(resolveMascot(clampPrefs({ brand: BRAND_DEEPSEEK }))).toBe(MASCOT_DEEPY)
+  expect(resolveMascot(clampPrefs({ brand: BRAND_MIKU }))).toBe(MASCOT_PACK)
   expect(resolveMascot(clampPrefs({ brand: BRAND_DEEPSEEK, mascot: MASCOT_CRAB }))).toBe(MASCOT_CRAB)
   expect(resolveMascot(clampPrefs({ mascot: MASCOT_OFF }))).toBe(MASCOT_OFF)
 })

@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "new",
+  "order": 2,
+  "external": true,
+  "zh": "将初音未来主题中任务运行会话左侧不显眼的呼吸圆点换成会轻跳的原创双马尾初音小图标，为会话行、折叠工作区与动效页预览统一绘制耳麦、洋红音符和腮红，保留转圈与扫光选项并遵循动效减弱设置。",
+  "en": "Replace the subtle breathing dot beside a running Miku-themed conversation with a hopping original twin-tail Miku icon, shared by session rows, closed-workspace markers and the Motion-tab preview, with a headset, magenta note and blush; the ring and shimmer choices and Reduced motion still work."
+}

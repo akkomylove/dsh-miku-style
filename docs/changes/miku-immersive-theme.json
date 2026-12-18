@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-17",
+  "group": "new",
+  "order": 1,
+  "external": true,
+  "zh": "为初音未来主题新增默认的随包字体预设与完整界面主题层，首页、侧栏、设置、菜单、输入框、对话气泡、Markdown、过程行和提问卡统一为水青、冰青与洋红的舞台外观；状态加载器、等待扫光与渐变文字、侧栏运行灯、消息进入、光标、上下文进度环和流式逐字淡入也使用同一套动态配色，并继续遵循动效减弱设置。",
+  "en": "Add the bundled default Miku typeface preset and a full interface theme layer for Hatsune Miku. Home, sidebar, settings, menus, composer, message bubbles, Markdown, process rows and question cards now share one aqua, ice and magenta stage; the waiting loader, status wash, running lights, message arrival, caret, context ring and streamed fade-in use the same animated palette while still honouring Reduced motion."
+}

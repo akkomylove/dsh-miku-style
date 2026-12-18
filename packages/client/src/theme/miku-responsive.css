@@ -1,0 +1,114 @@
+/* Narrow windows and phones. The page's width marks replace media queries so
+   page zoom is respected (D81); the host keeps its drawer, overflow menus and
+   composer layout while Miku's decoration steps back enough to leave them room. */
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-dialog {
+  margin-top: calc(var(--dsh-claude-page-height, 100dvh) * 0.04);
+  border-radius: 14px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-head {
+  gap: 4px;
+  padding: 14px 12px 8px 16px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-input {
+  height: 34px;
+  font-size: 16px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-filters {
+  max-width: calc(100% - 24px);
+  margin: 0 12px 8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-filters::-webkit-scrollbar {
+  display: none;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-list {
+  max-height: min(520px, calc(var(--dsh-claude-page-height, 100dvh) * 0.56));
+  padding: 2px 8px 8px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-section {
+  padding: 10px 10px 5px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-item {
+  gap: 10px;
+  padding: 6px 10px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-foot {
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  padding: 10px 14px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-hint {
+  gap: 5px;
+  font-size: 12px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-settings-row-segment > .dsh-claude-settings-row-text {
+  flex-basis: 100%;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-settings-inline-control {
+  flex-wrap: wrap;
+  max-width: 100%;
+  min-width: 0;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-480] .dsh-claude-search-head {
+  padding: 12px 10px 7px 14px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-480] .dsh-claude-search-filters {
+  max-width: calc(100% - 20px);
+  margin-inline: 10px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-480] .dsh-claude-search-item {
+  min-height: 42px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-480] .dsh-claude-settings-row-block > .dsh-claude-preview-picker {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (forced-colors: none) {
+  body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-480] {
+    --dsh-claude-miku-status-size: 18px;
+    --dsh-claude-miku-status-seat: 18px;
+    --dsh-claude-miku-status-top: calc(50% - 9px);
+  }
+
+  body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-480] .dsh-claude-pack {
+    bottom: 100%;
+    transform: scale(calc(var(--dsh-claude-pack-scale, 1) * 0.84));
+  }
+}
+
+@media (pointer: coarse) {
+  body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-search-filter {
+    height: 36px;
+  }
+
+  body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-search-item {
+    min-height: 44px;
+  }
+
+  body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-search-close {
+    width: 36px;
+    height: 36px;
+  }
+
+  body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-page-under-600] .dsh-claude-search-input {
+    min-height: 40px;
+  }
+}

@@ -25,12 +25,17 @@ function revealSteps(constants) {
   // every element below it on each batch, which measured as the whole page's
   // style recalc while a stream runs (D107).
   const scope = `${SCOPE}[${constants.CHAT_REVEAL_ATTR}] [data-streaming] [${constants.CHAT_REVEAL_RUN_ATTR}]`
+  const mikuScope = `${SCOPE}[data-dsh-claude-brand="miku"]`
+  const mikuLightScope = `${mikuScope}:not([data-ds-dark-theme])[${constants.CHAT_REVEAL_ATTR}] [data-streaming] [${constants.CHAT_REVEAL_RUN_ATTR}]`
+  const mikuDarkScope = `${mikuScope}[data-ds-dark-theme][${constants.CHAT_REVEAL_ATTR}] [data-streaming] [${constants.CHAT_REVEAL_RUN_ATTR}]`
   const rules = []
   for (let step = 0; step < steps; step += 1) {
     const name = `${constants.CHAT_REVEAL_HIGHLIGHT_PREFIX}${step}`
     const reached = step / (steps - 1)
     const alpha = ((floor + (1 - floor) * (1 - (1 - reached) ** curve)) * 100).toFixed(2)
     rules.push(`${scope}::highlight(${name}) {\n  color: color-mix(in srgb, var(${constants.CHAT_REVEAL_COLOR_VAR}, currentColor) ${alpha}%, transparent);\n}\n`)
+    rules.push(`${mikuLightScope}::highlight(${name}) {\n  color: color-mix(in srgb, #0f948c ${alpha}%, transparent);\n}\n`)
+    rules.push(`${mikuDarkScope}::highlight(${name}) {\n  color: color-mix(in srgb, #39c5bb ${alpha}%, transparent);\n}\n`)
   }
   return rules.join('\n')
 }

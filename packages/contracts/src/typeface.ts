@@ -109,6 +109,11 @@ export function toggleFontInStack(list: readonly string[], raw: string): string[
  * and symbol fallbacks intact.
  */
 export const FONT_PRESET_BASE = {
+  miku: {
+    [FONT_ROLE_PROSE]: "'Claude Style Inter','Claude Style Symbols','Noto Sans SC','Source Han Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Helvetica,Arial,sans-serif",
+    [FONT_ROLE_UI]: "'Claude Style Inter','Claude Style Symbols','Noto Sans SC','Source Han Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Helvetica,Arial,sans-serif",
+    [FONT_ROLE_CODE]: "'JetBrains Mono','Claude Style Symbols','Noto Sans SC','Source Han Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',ui-monospace,'SF Mono','Fira Code',Consolas,'Liberation Mono',Menlo,Courier,monospace",
+  },
   claude: {
     [FONT_ROLE_PROSE]: "'Anthropic Serif Web Text','Anthropic Serif','Claude Style Noto Serif','Claude Style Symbols','Noto Sans SC','Source Han Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
     [FONT_ROLE_UI]: "'Anthropic Sans Web Text','Anthropic Sans','Claude Style Inter','Claude Style Symbols','Noto Sans SC','Source Han Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Helvetica,Arial,sans-serif",
@@ -123,6 +128,11 @@ export const FONT_PRESET_BASE = {
 
 /** Concise primary family label displayed on a card when no custom stack is set. */
 export const FONT_PRESET_PRIMARY_LABEL = {
+  miku: {
+    [FONT_ROLE_PROSE]: 'Inter',
+    [FONT_ROLE_UI]: 'Inter',
+    [FONT_ROLE_CODE]: 'JetBrains Mono',
+  },
   claude: {
     [FONT_ROLE_PROSE]: 'Anthropic Serif',
     [FONT_ROLE_UI]: 'Anthropic Sans',
@@ -138,15 +148,13 @@ export const FONT_PRESET_PRIMARY_LABEL = {
 /** Curated role-ordered recommendations shown above installed system fonts. */
 export const FONT_RECOMMENDATIONS: Readonly<Record<FontRole, readonly string[]>> = {
   [FONT_ROLE_PROSE]: [
-    'Anthropic Serif',
-    'Claude Style Noto Serif',
-    'Anthropic Sans',
-    'Claude Style Inter',
+    'Inter',
+    'Noto Serif',
+    'Noto Sans SC',
     'LXGW WenKai',
     'Noto Serif SC',
     'Source Han Serif SC',
     'Songti SC',
-    'Noto Sans SC',
     'Source Han Sans SC',
     'PingFang SC',
     'Microsoft YaHei',
@@ -155,28 +163,23 @@ export const FONT_RECOMMENDATIONS: Readonly<Record<FontRole, readonly string[]>>
     'sans-serif',
   ],
   [FONT_ROLE_UI]: [
-    'Anthropic Sans',
-    'Claude Style Inter',
-    'Anthropic Serif',
-    'Claude Style Noto Serif',
-    'PingFang SC',
+    'Inter',
     'Noto Sans SC',
     'Source Han Sans SC',
+    'PingFang SC',
     'Microsoft YaHei',
     'SF Pro',
     'Segoe UI',
-    'Inter',
     'system-ui',
     'ui-sans-serif',
     'sans-serif',
   ],
   [FONT_ROLE_CODE]: [
-    'Anthropic Mono',
     'JetBrains Mono',
-    'SF Mono',
-    'Fira Code',
     'Cascadia Code',
     'Maple Mono',
+    'Fira Code',
+    'SF Mono',
     'Consolas',
     'Menlo',
     'Monaco',

@@ -315,32 +315,32 @@ body[data-dsh-claude-style] ::-webkit-scrollbar-thumb:hover {
    transcript and the editor own; the host's wash still stands everywhere else. */
 body[data-dsh-claude-style] [data-chat-flow][data-dsh-claude-selection-paint] *::selection,
 body[data-dsh-claude-style] [data-lexical-editor] *::selection {
-  background-color: #3366d0 !important;
-  color: #ffffff !important;
+  background-color: var(--dsh-claude-selection-bg, #3366d0) !important;
+  color: var(--dsh-claude-selection-ink, #ffffff) !important;
 }
 
 body[data-dsh-claude-style][data-dsh-window-blur] [data-chat-flow][data-dsh-claude-selection-paint] *::selection,
 body[data-dsh-claude-style][data-dsh-window-blur] [data-lexical-editor] *::selection {
-  background-color: #c7c7c6 !important;
-  color: #000000 !important;
+  background-color: var(--dsh-claude-selection-blur-bg, #c7c7c6) !important;
+  color: var(--dsh-claude-selection-blur-ink, #000000) !important;
 }
 
 /* Inline-code chips: the chip's own background paints above the selection
    highlight, so these paints are the channel-wise inverse of that wash. */
 body[data-dsh-claude-style] [data-chat-flow][data-dsh-claude-selection-paint] code:not(pre code)::selection {
-  background-color: rgb(40, 94, 206) !important;
+  background-color: var(--dsh-claude-selection-code-bg, rgb(40, 94, 206)) !important;
 }
 
 body[data-dsh-claude-style][data-dsh-window-blur] [data-chat-flow][data-dsh-claude-selection-paint] code:not(pre code)::selection {
-  background-color: rgb(196, 196, 195) !important;
+  background-color: var(--dsh-claude-selection-code-blur-bg, rgb(196, 196, 195)) !important;
 }
 
 body[data-dsh-claude-style]:not([data-ds-dark-theme]) [data-chat-flow][data-dsh-claude-selection-paint] code:not(pre code)::selection {
-  background-color: rgb(54, 107, 219) !important;
+  background-color: var(--dsh-claude-selection-code-light-bg, rgb(54, 107, 219)) !important;
 }
 
 body[data-dsh-claude-style]:not([data-ds-dark-theme])[data-dsh-window-blur] [data-chat-flow][data-dsh-claude-selection-paint] code:not(pre code)::selection {
-  background-color: rgb(209, 209, 208) !important;
+  background-color: var(--dsh-claude-selection-code-light-blur-bg, rgb(209, 209, 208)) !important;
 }
 
 /* Keyboard focus ring for whatever draws none of its own: espresso ink on

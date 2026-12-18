@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "fixes",
+  "order": 1,
+  "external": true,
+  "zh": "将初音未来主题的默认上下文占用色阶改为水青、鸢尾紫到洋红，并让设置里的饼图、圆环、百分比读数、轨道与饼图余量统一采用水青半透明配色；同时约束主题风格卡里的 DeepSeek 字标宽度，修复长字标越出卡片边界的问题。",
+  "en": "Change the default Hatsune Miku context-meter ramp to aqua, iris and magenta, with matching aqua-glass stage, tracks, pie remainder and percentage readouts in settings; constrain the DeepSeek wordmark inside the theme-style card so it scales to fit instead of overflowing."
+}

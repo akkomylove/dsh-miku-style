@@ -33,7 +33,7 @@ test('a stored accent becomes a scheme record and the earlier fields are emptied
   expect(patch!.customAccent).toBe('')
   expect(patch!.paletteColors).toBe('custom')
   const schemes = (patch!.paletteSchemes ?? []).map(entry => parsePaletteScheme(entry, PALETTE_PRESETS))
-  expect(schemes).toEqual([{ id: 'custom', name: '', base: 'claude', accent: '#1a7f5a' }])
+  expect(schemes).toEqual([{ id: 'custom', name: '', base: 'miku', accent: '#1a7f5a' }])
 })
 
 test('the earlier four-colour card is carried into the scheme records', () => {
@@ -43,7 +43,7 @@ test('the earlier four-colour card is carried into the scheme records', () => {
   expect(patch!.customCanvasLight).toBe('')
   expect(patch!.customCanvasDark).toBe('')
   const schemes = (patch!.paletteSchemes ?? []).map(entry => parsePaletteScheme(entry, PALETTE_PRESETS))
-  expect(schemes).toEqual([{ id: 'custom', name: '', base: 'claude', accent: '#1a7f5a', background: { light: '#faf9f5', dark: '#161616' } }])
+  expect(schemes).toEqual([{ id: 'custom', name: '', base: 'miku', accent: '#1a7f5a', background: { light: '#faf9f5', dark: '#161616' } }])
 })
 
 test('the retired inline-code choice is carried and reads as the palette', () => {

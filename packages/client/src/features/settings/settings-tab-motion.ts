@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { AUTO_POPOVER_ACCOUNT, AUTO_POPOVER_ALL, AUTO_POPOVER_OFF, MOTION_FULL, MOTION_REDUCED, MOTION_SYSTEM, ONGOING_INDICATOR_BREATHE, ONGOING_INDICATOR_RING, ONGOING_INDICATOR_SHIMMER } from '../../constants'
+import { AUTO_POPOVER_ACCOUNT, AUTO_POPOVER_ALL, AUTO_POPOVER_OFF, BRAND_MIKU, MOTION_FULL, MOTION_REDUCED, MOTION_SYSTEM, ONGOING_INDICATOR_BREATHE, ONGOING_INDICATOR_RING, ONGOING_INDICATOR_SHIMMER } from '../../constants'
 import { PreviewCards } from '../../shared/preview-cards'
 import type { PreviewOption } from '../../shared/preview-cards'
 import type { Prefs } from '../../constants'
@@ -31,7 +31,7 @@ export function createSettingsMotionTab(): SettingsTab {
       ),
     })
     const options: PreviewOption<Prefs['ongoingIndicator']>[] = [
-      option(ONGOING_INDICATOR_BREATHE, copy('ongoingBreathe')),
+      option(ONGOING_INDICATOR_BREATHE, prefs.brand === BRAND_MIKU ? copy('ongoingMiku') : copy('ongoingBreathe')),
       option(ONGOING_INDICATOR_RING, copy('ongoingRing')),
       option(ONGOING_INDICATOR_SHIMMER, copy('ongoingShimmer')),
     ]

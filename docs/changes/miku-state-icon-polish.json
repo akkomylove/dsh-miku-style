@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "new",
+  "order": 3,
+  "external": true,
+  "zh": "为初音未来主题补充未读完成、等待回答与超时音符图标，让空闲吉祥物在轻哼、歪头与走路之间轮换并在等待回答时歪头好奇；同时主题化对话视图标签、已完成回合摘要、搜索浮层、权限与推理胶囊、顶栏按钮和回到底部按钮，并把全界面样式按职责拆成六张表。",
+  "en": "Add sparkling done, questioning waiting and note status icons, let idle Miku rotate humming, curious tilt and walking with a curious tilt for awaiting input, theme the view tabs, settled-turn capsule, search pane, consent and effort chips, header buttons and back-to-end button, and split the Miku foundation into responsibility sheets."
+}

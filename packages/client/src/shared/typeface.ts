@@ -8,7 +8,7 @@ import {
   normalizeFontFamily,
 } from '@dsh-claude-style/contracts/typeface'
 import type { FontRole } from '@dsh-claude-style/contracts/typeface'
-import { TYPEFACE_HOST, TYPEFACE_SYSTEM } from '../constants'
+import { TYPEFACE_HOST, TYPEFACE_MIKU, TYPEFACE_SYSTEM } from '../constants'
 import type { Prefs } from '../constants'
 
 /** Body custom properties managed by custom font stacks. */
@@ -41,6 +41,8 @@ export function composeCustomFontValue(
   const head = formatFontFamilyList(custom)
   const tail = typeface === TYPEFACE_HOST
     ? (hostFallback !== undefined && hostFallback.trim() !== '' ? hostFallback.trim() : HOST_FALLBACK_DEFAULT[role])
+    : typeface === TYPEFACE_MIKU
+      ? FONT_PRESET_BASE.miku[role]
     : typeface === TYPEFACE_SYSTEM
       ? FONT_PRESET_BASE.system[role]
       : FONT_PRESET_BASE.claude[role]

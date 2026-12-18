@@ -22,6 +22,8 @@ export const CHAT_FLOW_SLOT_SELECTOR = '[data-slot="conversation.chat.flow"]'
  * turn ends, every row but its answer, whether or not the turn stands folded.
  */
 export const TURN_PROCESS_MEMBER_ATTRIBUTE = 'data-turn-process-member'
+/** The toggle of a settled turn's process: its label carries the elapsed time and opens the process rows. */
+export const TURN_PROCESS_CONTROL_SELECTOR = '[data-turn-process]'
 /**
  * One tool call's row. It lives inside the assistant block, so it does not
  * have to arrive as a new flow block of its own.

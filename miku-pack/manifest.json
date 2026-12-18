@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "miku",
+  "name": "初音未来 · 动画角色包",
+  "models": [
+    "miku",
+    "hatsune-miku"
+  ],
+  "idleAnimationId": "idle"
+}

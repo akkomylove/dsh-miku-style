@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "new",
+  "order": 4,
+  "external": true,
+  "zh": "为初音未来主题补充窄屏与移动端适配，480 像素以下主题风格卡改为单列，搜索分类可横向滑动、底部提示换行、设置控件自动换行，360 至 560 像素下页面与输入区不溢出，吉祥物缩小并抬到输入框上沿，状态图标缩为 18 像素。同时重定十色数据盘与八个上下文分类色，浅深色下通过对比度与色差校验，并把会话详情面板的分区、图例、指标与 chip 统一为初音玻璃风格。",
+  "en": "Add narrow-screen and phone polish for the Miku theme. Theme cards become one column below 480 pixels, search categories scroll sideways and footer hints wrap, settings controls wrap, pages and the composer stay within 360–560 pixel viewports, the mascot scales down and steps above the composer edge, and status icons shrink to 18 pixels. Redefine the ten-colour data palette and eight context categories with contrast and colour-distance checks in both themes, and bring session-detail sections, legends, figures and chips into the same Miku glass language."
+}

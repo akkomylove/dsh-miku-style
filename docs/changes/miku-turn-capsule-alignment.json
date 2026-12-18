@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "fixes",
+  "order": 5,
+  "external": true,
+  "zh": "修正已完成回合摘要条的对齐，把水青渐变、描边与阴影绘制在贴合内容盒的内缩层上，为文字和下拉箭头加入对称左右留白与竖直居中，同时保持按钮外框高度和原有间距。",
+  "en": "Fix the alignment of the settled-turn summary capsule by painting its aqua gradient, rim and shadow in an inset layer over the content box, with symmetric inline padding and vertical centring for the label and chevron while keeping the host button's outer height and spacing."
+}

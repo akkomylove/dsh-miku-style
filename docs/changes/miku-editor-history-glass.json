@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "new",
+  "order": 8,
+  "external": true,
+  "zh": "补齐初音未来主题的消息内联编辑框与版本历史行，编辑框带水青聚焦光晕、水青光标和玻璃底，取消键为薄玻璃胶囊，保存键与回退确认主按钮共用青到水青渐变，版本历史行与回退文件行统一水青分隔、悬停薄雾和当前版本标记。",
+  "en": "Finish the Hatsune Miku inline message editor and revision rows. The editor gains an aqua focus halo, aqua caret and glass fill, the cancel key becomes a thin-glass pill, the save key shares the aqua gradient with the rewind confirmation, and revision rows and rewind files share aqua dividers, a hover wash and a current-version mark."
+}

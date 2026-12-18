@@ -121,13 +121,13 @@ function checkTokenGates(label, rule, selectors, gates, names) {
     const name = node.prop
     const where = `${label}:${node.source.start.line}`
     if (name.startsWith('--dsw-font-')) {
-      if (!every(gates.typeface, gates.typeface.claude) && !every(gates.typeface, gates.typeface.system)) throw new Error(`build: ${where} writes ${name} outside the skin-owned typeface gates`)
+      if (!every(gates.typeface, gates.typeface.miku) && !every(gates.typeface, gates.typeface.claude) && !every(gates.typeface, gates.typeface.system)) throw new Error(`build: ${where} writes ${name} outside the skin-owned typeface gates`)
     } else if (name.startsWith('--dsw-')) {
       if (!every(gates.palette, gates.palette.claude)) throw new Error(`build: ${where} writes ${name} outside the Claude palette gate`)
     }
     if (!name.startsWith('--dsh-claude-')) continue
     const gate = name.startsWith('--dsh-claude-font-') ? gates.typeface : gates.palette
-    if (every(gate, gate.claude)) names.claude.add(name)
+    if (every(gate, gate.miku) || every(gate, gate.claude)) names.claude.add(name)
     if (every(gate, gate.host)) names.host.add(name)
   }
 }

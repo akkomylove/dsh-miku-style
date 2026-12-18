@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "new",
+  "order": 7,
+  "external": true,
+  "zh": "把初音未来主题延伸到宿主设置弹窗，账号与通用设置的左侧导航改为水青渐变胶囊与薄雾悬停，打开配置文件按钮和关闭键改为水青玻璃键，账号卡与设置卡加上细水青边和淡玻璃底，保持宿主布局与其他主题外观不变。",
+  "en": "Extend the Hatsune Miku theme to host settings dialogs. Account and general-settings navigation gets aqua gradient pills with a thin hover wash, the open-config and close keys become aqua glass, and account and settings cards gain fine aqua rims and a light glass fill without changing host layout or other themes."
+}

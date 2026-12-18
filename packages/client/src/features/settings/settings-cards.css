@@ -107,6 +107,15 @@ body[data-dsh-claude-style] .dsh-claude-brand-card-logo[data-brand="claude"] {
   background-image: var(--dsh-claude-image-claude-mark-clay);
 }
 
+body[data-dsh-claude-style] .dsh-claude-brand-card-logo[data-brand="miku"] {
+  background-image: var(--dsh-claude-image-miku-mark);
+}
+
+body[data-dsh-claude-style] .dsh-claude-brand-card[data-brand="miku"] .dsh-claude-brand-card-word {
+  -webkit-mask: var(--dsh-claude-mask-miku-word);
+  mask: var(--dsh-claude-mask-miku-word);
+}
+
 /* The theme style's card reads left to right: the mark, then the brand's word.
    Claude's word is the sidebar's own wordmark, masked over the label colour;
    DeepSeek's lockup carries its whale and its word as one piece, the whale in
@@ -135,6 +144,7 @@ body[data-dsh-claude-style] .dsh-claude-brand-card-lockup svg {
   display: block;
   height: 100%;
   width: auto;
+  max-width: 100%;
   overflow: visible;
 }
 

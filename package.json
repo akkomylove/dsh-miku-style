@@ -1,7 +1,7 @@
 {
-  "name": "dsh-claude-style",
-  "description": "Claude Code Desktop theme for DeepSeek Harness (dsh) web GUI — visual & interaction overhaul",
-  "version": "0.23.4",
+  "name": "dsh-miku-style",
+  "description": "Hatsune Miku fan theme for DeepSeek Harness (dsh) web GUI — MIKU / 39",
+  "version": "0.1.0",
   "type": "module",
   "main": "lib/host/index.js",
   "icon": "lib/claude-mark.svg",
@@ -67,7 +67,10 @@
     "packages/client/src/features/composer-markdown/LICENSE-marked-katex-extension",
     "packages/client/src/features/mascot/LICENSE-fflate",
     "docs/MASCOT-PACKS.md",
-    "docs/THIRD_PARTY_NOTICES.md"
+    "docs/THIRD_PARTY_NOTICES.md",
+    "docs/MIKU.md",
+    "docs/miku",
+    "miku-pack"
   ],
   "keywords": [
     "dsh",
@@ -76,6 +79,9 @@
     "cordis",
     "web-ui",
     "theme",
+    "miku",
+    "hatsune-miku",
+    "vocaloid",
     "claude",
     "claude-code",
     "desktop-theme",
@@ -86,11 +92,11 @@
   "author": "Nwflower",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Nwflower/dsh-claude-style.git"
+    "url": "git+https://github.com/akkomylove/dsh-miku-style.git"
   },
-  "homepage": "https://github.com/Nwflower/dsh-claude-style#readme",
+  "homepage": "https://github.com/akkomylove/dsh-miku-style#readme",
   "bugs": {
-    "url": "https://github.com/Nwflower/dsh-claude-style/issues"
+    "url": "https://github.com/akkomylove/dsh-miku-style/issues"
   },
   "peerDependencies": {
     "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.2-rc.3",

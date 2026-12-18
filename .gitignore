@@ -13,3 +13,7 @@ lib/
 
 # Editor session state
 .claude/
+
+# Python bytecode from the artwork scripts
+__pycache__/
+*.py[cod]

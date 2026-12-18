@@ -8,15 +8,16 @@
   "properties": {
     "$schema": { "type": "string" },
     "typeface": {
-      "description": "Font tokens: `claude` under the Claude typeface, `system` under System sans, `host` under the host's.",
+      "description": "Font tokens: `miku` under the bundled Miku typeface, `claude` under the Claude typeface, `system` under System sans, `host` under the host's.",
       "type": "array",
       "items": {
         "type": "object",
         "required": ["token"],
-        "anyOf": [{ "required": ["claude"] }, { "required": ["host"] }],
+        "anyOf": [{ "required": ["miku"] }, { "required": ["claude"] }, { "required": ["host"] }],
         "additionalProperties": false,
         "properties": {
           "token": { "$ref": "#/$defs/token" },
+          "miku": { "$ref": "#/$defs/value" },
           "claude": { "$ref": "#/$defs/value" },
           "system": { "$ref": "#/$defs/value" },
           "host": { "$ref": "#/$defs/value" },

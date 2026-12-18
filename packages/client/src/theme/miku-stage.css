@@ -1,0 +1,134 @@
+/* Miku 39 · full-shell foundation. The palette and type presets set the base
+   tokens; this sheet shapes the stage around them: twin-tail aqua, a magenta
+   accent, glass panels and the hardware-console geometry of the settings deck. */
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] {
+  --miku-aqua: #39c5bb;
+  --miku-ice: #8df3e8;
+  --miku-bright: #5bdbd1;
+  --miku-teal: #0f948c;
+  --miku-teal-deep: #0a7a73;
+  --miku-teal-ink: #0a5960;
+  --miku-pink: #e12885;
+  --miku-pink-soft: #ff8cc6;
+  --miku-ink: #052f36;
+  --miku-night: #07171c;
+  --miku-line: color-mix(in srgb, #39c5bb 34%, var(--dsw-alias-border-l1));
+  --miku-line-strong: color-mix(in srgb, #39c5bb 52%, var(--dsw-alias-border-l1));
+  --miku-glow: 0 12px 30px -18px rgba(57, 197, 187, 0.72);
+  --miku-glow-soft: 0 0 22px -8px rgba(57, 197, 187, 0.55);
+  --miku-wash-hover: rgba(57, 197, 187, 0.11);
+  --miku-control-hover: rgba(57, 197, 187, 0.12);
+  --miku-transition-key: background-color var(--dsh-claude-timing-feedback), color var(--dsh-claude-timing-feedback), box-shadow var(--dsh-claude-timing-feedback);
+  --miku-key-bg:
+    radial-gradient(120% 160% at 16% -18%, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0.18) 34%, transparent 58%),
+    linear-gradient(112deg, #8df3e8 0%, #5bdbd1 44%, #39c5bb 100%);
+  --miku-key-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.52),
+    0 3px 10px -4px rgba(10, 122, 115, 0.55);
+  --miku-popover-bg:
+    linear-gradient(90deg, #39c5bb 0%, #8df3e8 48%, #e12885 100%) top / 100% 2px no-repeat,
+    linear-gradient(158deg, rgba(253, 255, 255, 0.98) 0%, rgba(230, 249, 245, 0.97) 100%);
+  --miku-popover-shadow:
+    0 22px 48px -22px rgba(5, 58, 60, 0.42),
+    0 4px 14px -8px rgba(57, 197, 187, 0.42);
+  --dsh-claude-selection-bg: rgba(57, 197, 187, 0.36);
+  --dsh-claude-selection-ink: #052f36;
+  --dsh-claude-selection-blur-bg: rgba(164, 190, 187, 0.68);
+  --dsh-claude-selection-blur-ink: #17383b;
+  --dsh-claude-selection-code-bg: rgba(57, 197, 187, 0.42);
+  --dsh-claude-selection-code-blur-bg: rgba(189, 205, 203, 0.7);
+  --dsh-claude-selection-code-light-bg: rgba(15, 148, 140, 0.26);
+  --dsh-claude-selection-code-light-blur-bg: rgba(180, 196, 194, 0.7);
+  --dsh-claude-pie-rest: rgba(15, 148, 140, 0.16);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] {
+  --dsh-claude-selection-bg: rgba(57, 197, 187, 0.44);
+  --dsh-claude-selection-ink: #f2fffd;
+  --dsh-claude-selection-blur-bg: rgba(104, 144, 142, 0.58);
+  --dsh-claude-selection-blur-ink: #e6f6f3;
+  --dsh-claude-selection-code-bg: rgba(57, 197, 187, 0.48);
+  --dsh-claude-selection-code-blur-bg: rgba(124, 157, 155, 0.58);
+  --dsh-claude-pie-rest: rgba(57, 197, 187, 0.2);
+}
+
+/* The canvas is an empty stage: two soft lights and a faint grid visible
+   through the transparent centre column. The palette gate and wallpaper gate
+   keep the host's own canvas and wallpaper plugins in charge of their modes. */
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-palette="claude"]:not([data-we-wallpaper]):not([data-ds-dark-theme]) {
+  background-color: #edf9f7;
+  background-image:
+    radial-gradient(58% 52% at 3% -4%, rgba(57, 197, 187, 0.22) 0%, transparent 72%),
+    radial-gradient(38% 40% at 102% 2%, rgba(225, 40, 133, 0.1) 0%, transparent 72%),
+    radial-gradient(54% 44% at 55% 106%, rgba(57, 197, 187, 0.14) 0%, transparent 72%),
+    linear-gradient(90deg, rgba(15, 148, 140, 0.035) 1px, transparent 1px),
+    linear-gradient(rgba(15, 148, 140, 0.035) 1px, transparent 1px);
+  background-size: auto, auto, auto, 72px 72px, 72px 72px;
+  background-attachment: fixed;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-palette="claude"]:not([data-we-wallpaper])[data-ds-dark-theme] {
+  background-color: #061418;
+  background-image:
+    radial-gradient(58% 54% at 3% -4%, rgba(57, 197, 187, 0.17) 0%, transparent 72%),
+    radial-gradient(38% 42% at 102% 2%, rgba(225, 40, 133, 0.12) 0%, transparent 72%),
+    radial-gradient(50% 42% at 52% 106%, rgba(57, 197, 187, 0.09) 0%, transparent 72%),
+    radial-gradient(rgba(142, 243, 232, 0.11) 0.7px, transparent 0.9px);
+  background-size: auto, auto, auto, 19px 19px;
+  background-attachment: fixed;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-palette="claude"]:not([data-we-wallpaper]) #root,
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-palette="claude"]:not([data-we-wallpaper]) :is([data-pane="conversation"], [data-dsh-claude-part~="center-column"]) {
+  background: transparent;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-palette="claude"]:not([data-we-wallpaper]):not([data-ds-dark-theme]) :is([data-pane="sidebar"], [data-dsh-claude-part~="sidebar-column"], .dshDesktopSidebarSurface) {
+  background-color: #e7f6f2;
+  background-image:
+    radial-gradient(90% 32% at 0% 0%, rgba(57, 197, 187, 0.18) 0%, transparent 74%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.76) 0%, rgba(225, 247, 243, 0.62) 55%, rgba(213, 242, 237, 0.8) 100%);
+  border-right-color: rgba(57, 197, 187, 0.24);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-palette="claude"]:not([data-we-wallpaper])[data-ds-dark-theme] :is([data-pane="sidebar"], [data-dsh-claude-part~="sidebar-column"], .dshDesktopSidebarSurface) {
+  background-color: #081a1f;
+  background-image:
+    radial-gradient(90% 34% at 0% 0%, rgba(57, 197, 187, 0.15) 0%, transparent 74%),
+    linear-gradient(180deg, #0c2329 0%, #091c21 52%, #07171c 100%);
+  border-right-color: rgba(57, 197, 187, 0.18);
+}
+
+/* Typography beyond the preset: stronger geometric display weights, and the
+   hero line as an aqua-to-magenta ribbon of light. */
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] :is([data-dsh-claude-part~="markdown"] h1, [data-dsh-claude-part~="markdown"] h2, [data-dsh-claude-part~="markdown"] h3, [data-dsh-claude-part~="text-headline"], .dsh-claude-settings-title, .dsh-claude-settings-row-title) {
+  font-weight: 700;
+  letter-spacing: -0.018em;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-home-layout] [data-dsh-claude-home-hero] [data-dsh-claude-part~="hero-headline"] {
+  gap: 12px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-home-layout] [data-dsh-claude-home-hero] [data-dsh-claude-part~="hero-mark"]::before {
+  width: 32px;
+  height: 32px;
+  filter: drop-shadow(0 0 10px rgba(57, 197, 187, 0.56));
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-home-layout] [data-dsh-claude-home-hero] [data-dsh-claude-part~="hero-headline"] [data-dsh-claude-part~="hero-title-group"] > span {
+  font-family: var(--dsw-font-family);
+  font-size: calc(30px * var(--dsh-claude-interface-font-scale, 1));
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -0.035em;
+  color: transparent;
+  background: linear-gradient(100deg, #075d5b 0%, #0f948c 46%, #16a79f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-dsh-claude-home-layout][data-ds-dark-theme] [data-dsh-claude-home-hero] [data-dsh-claude-part~="hero-headline"] [data-dsh-claude-part~="hero-title-group"] > span {
+  background-image: linear-gradient(100deg, #f2fffd 0%, #b8fff6 35%, #6ce5da 72%, #39c5bb 100%);
+}

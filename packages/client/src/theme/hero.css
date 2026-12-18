@@ -1,21 +1,21 @@
 /* The new-conversation hero ships the DeepSeek fish; swap it for the selected
    brand mark. The mark is painted on the hitbox and React keeps owning its own
    node: the slot wrapper the host puts its art behind is taken off the page by
-   features/brand/brand-slots.ts, and a bare svg is hidden here. The hero keeps
-   the clay fill in both brands, matching the shipped accent treatment. */
-body[data-dsh-claude-style][data-dsh-claude-brand="claude"] [data-dsh-claude-part~="hero-mark"] svg {
+   features/brand/brand-slots.ts, and a bare svg is hidden here. Each brand's
+   sheet variable supplies its mark's fill. */
+body[data-dsh-claude-style]:is([data-dsh-claude-brand="claude"], [data-dsh-claude-brand="miku"]) [data-dsh-claude-part~="hero-mark"] svg {
   display: none;
 }
 
-body[data-dsh-claude-style][data-dsh-claude-brand="claude"] [data-dsh-claude-part~="hero-mark"]::before {
+body[data-dsh-claude-style]:is([data-dsh-claude-brand="claude"], [data-dsh-claude-brand="miku"]) [data-dsh-claude-part~="hero-mark"]::before {
   content: "";
   flex: none;
   width: 42.5px;
   height: 42.5px;
 }
 
-body[data-dsh-claude-style][data-dsh-claude-brand="claude"] [data-dsh-claude-part~="hero-mark"]::before {
-  background-image: var(--dsh-claude-image-claude-mark-clay);
+body[data-dsh-claude-style]:is([data-dsh-claude-brand="claude"], [data-dsh-claude-brand="miku"]) [data-dsh-claude-part~="hero-mark"]::before {
+  background-image: var(--dsh-claude-brand-hero-mark);
 }
 
 /* The DeepSeek brand keeps the host's own fish, and paints it in DeepSeek's
@@ -65,4 +65,3 @@ body[data-dsh-claude-style][data-dsh-claude-home-layout][data-dsh-claude-motion=
   from { opacity: 0; transform: translateY(var(--dsh-claude-distance-rise)); filter: blur(var(--dsh-claude-blur-enter)); }
   to { opacity: 1; transform: none; filter: blur(0); }
 }
-

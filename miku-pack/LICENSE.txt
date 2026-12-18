@@ -1,0 +1,7 @@
+MIKU / 39 mascot pack for the personal Hatsune Miku fan theme.
+Character design and model sheet supplied by the user for this local theme.
+The animated spritesheets are drawn from that reference by scripts/art/draw-miku.py:
+the character is cut out of the sheet, split into body and twintail layers, and
+rigged for breathing, blinking, expressions and gestures. The reference sheet
+itself is documentation only.
+Do not redistribute the illustration without permission. Hatsune Miku is a character of Crypton Future Media.

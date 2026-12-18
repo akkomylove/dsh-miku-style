@@ -51,8 +51,8 @@ const CACHE_DIR = cachePath(ROOT, 'build')
 /** The code that checks and vectorizes a sheet: part of every vector's cache key. */
 const ASSETS_MODULE = path.join(ROOT, 'packages', 'assets', 'assets.mjs')
 
-/** The clay icon remains visible on both canvases where the plain black mark does not. */
-const ICON_SOURCE = 'claude-mark-clay.svg'
+/** The Miku mark remains visible on both canvases as the plugin icon. */
+const ICON_SOURCE = 'miku-mark.svg'
 const ICON_FILE = 'claude-mark.svg'
 
 /** Theme and feature sheets share one rank order because later rules win ties (D76). */
@@ -75,7 +75,17 @@ const THEME_SHEETS = [
   { file: 'theme/hero.css', rank: 70 },
   { file: 'theme/sidebar.css', rank: 110 },
   { file: 'theme/third-party.css', rank: 300 },
+  // Miku's layer runs last among the skin's own sheets so its identity covers
+  // the neutral feature surfaces without touching the page-scale hand-off.
+  { file: 'theme/miku-stage.css', rank: 381 },
+  { file: 'theme/miku-shell.css', rank: 382 },
+  { file: 'theme/miku-settings.css', rank: 383 },
+  { file: 'theme/miku-chat.css', rank: 384 },
+  { file: 'theme/miku-motion.css', rank: 386 },
+  { file: 'theme/miku-polish.css', rank: 388 },
+  { file: 'theme/miku-responsive.css', rank: 389 },
   { file: 'shared/page-scale.css', rank: 390 },
+  { file: 'theme/miku-pages.css', rank: 391 },
   // Last: the page on a wallpaper restates what the features paint on the shell
   { file: 'theme/wallpaper.css', rank: 400 },
 ]
@@ -146,7 +156,7 @@ const CONSTANTS = (() => {
     if (module[name] === undefined) throw new Error(`build: ${file} exports no ${name}`)
     return [name, module[name]]
   }))
-  const { BRAND_ATTR, BRAND_DEEPSEEK, BRAND_DEFAULT_PRESETS, BRANDS, COMPOSER_ATTR, CUSTOM_EDGES_ATTR, PALETTE_ATTR, PALETTE_CARD_ATTR, PALETTE_CLAUDE, PALETTE_EDGES, PALETTE_HOST, PALETTE_PRESETS, TYPEFACE_ATTR, TYPEFACE_CLAUDE, TYPEFACE_HOST, TYPEFACE_SYSTEM } = pick(constants, constantsFile, ['BRAND_ATTR', 'BRAND_DEEPSEEK', 'BRAND_DEFAULT_PRESETS', 'BRANDS', 'COMPOSER_ATTR', 'CUSTOM_EDGES_ATTR', 'PALETTE_ATTR', 'PALETTE_CARD_ATTR', 'PALETTE_CLAUDE', 'PALETTE_EDGES', 'PALETTE_HOST', 'PALETTE_PRESETS', 'TYPEFACE_ATTR', 'TYPEFACE_CLAUDE', 'TYPEFACE_HOST', 'TYPEFACE_SYSTEM'])
+  const { BRAND_ATTR, BRAND_DEEPSEEK, BRAND_DEFAULT_PRESETS, BRANDS, COMPOSER_ATTR, CUSTOM_EDGES_ATTR, PALETTE_ATTR, PALETTE_CARD_ATTR, PALETTE_CLAUDE, PALETTE_EDGES, PALETTE_HOST, PALETTE_PRESETS, TYPEFACE_ATTR, TYPEFACE_MIKU, TYPEFACE_CLAUDE, TYPEFACE_HOST, TYPEFACE_SYSTEM } = pick(constants, constantsFile, ['BRAND_ATTR', 'BRAND_DEEPSEEK', 'BRAND_DEFAULT_PRESETS', 'BRANDS', 'COMPOSER_ATTR', 'CUSTOM_EDGES_ATTR', 'PALETTE_ATTR', 'PALETTE_CARD_ATTR', 'PALETTE_CLAUDE', 'PALETTE_EDGES', 'PALETTE_HOST', 'PALETTE_PRESETS', 'TYPEFACE_ATTR', 'TYPEFACE_MIKU', 'TYPEFACE_CLAUDE', 'TYPEFACE_HOST', 'TYPEFACE_SYSTEM'])
   return {
     // The gate attributes css.mjs stamps and writes the token blocks under: who paints
     // the colours and who sets the type (D97), the composer preference and the brand's blocks (D9).
@@ -155,7 +165,7 @@ const CONSTANTS = (() => {
       palette: { attribute: PALETTE_ATTR, claude: PALETTE_CLAUDE, host: PALETTE_HOST },
       paletteCard: { attribute: PALETTE_CARD_ATTR },
       customEdges: { attribute: CUSTOM_EDGES_ATTR, values: PALETTE_EDGES },
-      typeface: { attribute: TYPEFACE_ATTR, claude: TYPEFACE_CLAUDE, system: TYPEFACE_SYSTEM, host: TYPEFACE_HOST },
+      typeface: { attribute: TYPEFACE_ATTR, miku: TYPEFACE_MIKU, claude: TYPEFACE_CLAUDE, system: TYPEFACE_SYSTEM, host: TYPEFACE_HOST },
       brand: { attribute: BRAND_ATTR, deepseek: BRAND_DEEPSEEK, defaults: BRAND_DEFAULT_PRESETS },
     },
     brands: BRANDS,
@@ -174,6 +184,12 @@ const BRAND_MARKS = [
   'claude-mark.svg',
   'claude-word.svg',
   'claude-mark-clay.svg',
+  'miku-mark.svg',
+  'miku-word.svg',
+  'miku-run.svg',
+  'miku-wait.svg',
+  'miku-done.svg',
+  'miku-note.svg',
   // The account row's picture when no avatar is behind it, under the Claude brand.
   'anthropic-mark.svg',
   // The host's own whale mark (ui-primitives FishLogo), in DeepSeek's brand blue.

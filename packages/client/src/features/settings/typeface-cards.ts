@@ -8,7 +8,7 @@ import {
   FONT_ROLE_UI,
 } from '@dsh-claude-style/contracts/typeface'
 import type { FontRole } from '@dsh-claude-style/contracts/typeface'
-import { TYPEFACE_HOST, TYPEFACE_SYSTEM } from '../../constants'
+import { TYPEFACE_HOST } from '../../constants'
 import type { Prefs } from '../../constants'
 import { activateOnCardKey } from '../../shared/preview-cards'
 import { Glyph } from '../../shared/settings-glyphs'
@@ -38,8 +38,7 @@ const SAMPLE_SUBTITLE = '探索未至之境'
 /** Primary display name shown on a card when no custom family stack is configured. */
 function defaultFamilyLabel(typeface: Prefs['typeface'], role: FontRole): string {
   if (typeface === TYPEFACE_HOST) return copy('typefaceHost')
-  if (typeface === TYPEFACE_SYSTEM) return FONT_PRESET_PRIMARY_LABEL.system[role]
-  return FONT_PRESET_PRIMARY_LABEL.claude[role]
+  return FONT_PRESET_PRIMARY_LABEL[typeface][role]
 }
 
 function roleSample(role: FontRole): React.ReactElement {

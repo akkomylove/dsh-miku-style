@@ -32,6 +32,9 @@ import { messageAnswerActionsScenario } from './scenarios/message-answer-actions
 import { messageActionsScenario } from './scenarios/message-actions.mjs'
 import { messageRewindFilesScenario } from './scenarios/message-rewind-files.mjs'
 import { systemTypographyScenario } from './scenarios/system-typography.mjs'
+import { mikuThemeScenario } from './scenarios/miku-theme.mjs'
+import { mikuNarrowScenario } from './scenarios/miku-narrow.mjs'
+import { mikuPagesScenario } from './scenarios/miku-pages.mjs'
 import { mobileHomeScenario } from './scenarios/mobile-home.mjs'
 import { composerViewportScenario } from './scenarios/composer-viewport.mjs'
 import { composerLiveScenario } from './scenarios/composer-live.mjs'
@@ -183,6 +186,11 @@ const SCENARIOS = {
   messageActions: messageActionsScenario({ check }),
   messageRewindFiles: messageRewindFilesScenario({ check }),
   systemTypography: systemTypographyScenario(),
+  /** The Miku style layer: theme cards, default ramp, status glyphs and the remaining conversation chrome. */
+  mikuTheme: mikuThemeScenario({ check }),
+  /** The Miku theme on phone and narrow split widths: settings, search and conversation stay in the viewport. */
+mikuNarrow: mikuNarrowScenario({ check }),
+mikuPages: mikuPagesScenario({ check }),
   /** A scripted answer: the reader's message, the thought, the markdown. */
   conversation: {
     script: 'greeting',

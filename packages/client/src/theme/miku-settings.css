@@ -1,0 +1,282 @@
+/* Settings: translucent glass cards, lit switches, aqua focus and a shared
+   "stage key" treatment for every segmented control outside the tab deck. */
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] :is([data-dsh-claude-part~="settings-area"] [data-dsh-claude-part~="panel"], [data-dsh-claude-part~="settings-area"] [role="dialog"], [data-dsh-claude-part~="overlay"] > [data-dsh-claude-part~="panel"]) {
+  border-color: rgba(57, 197, 187, 0.27);
+  background:
+    radial-gradient(70% 55% at 95% 0%, rgba(57, 197, 187, 0.1) 0%, transparent 74%),
+    linear-gradient(158deg, rgba(253, 255, 255, 0.98) 0%, rgba(231, 250, 246, 0.98) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 32px 80px -46px rgba(6, 87, 84, 0.58);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] :is([data-dsh-claude-part~="settings-area"] [data-dsh-claude-part~="panel"], [data-dsh-claude-part~="settings-area"] [role="dialog"], [data-dsh-claude-part~="overlay"] > [data-dsh-claude-part~="panel"]) {
+  border-color: rgba(57, 197, 187, 0.22);
+  background:
+    radial-gradient(70% 55% at 95% 0%, rgba(57, 197, 187, 0.11) 0%, transparent 74%),
+    linear-gradient(158deg, #10282d 0%, #0b1d22 100%);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] :is(.dsh-claude-settings-group, .dsh-claude-settings-notice, .dsh-claude-settings-row-desc) {
+  color: color-mix(in srgb, var(--dsw-alias-label-tertiary) 72%, #0f948c);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-group {
+  font-family: var(--dsh-claude-font-code);
+  font-size: calc(11px * var(--dsh-claude-interface-font-scale, 1));
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: color-mix(in srgb, var(--dsw-alias-label-secondary) 70%, #0f948c);
+  border-top-color: rgba(57, 197, 187, 0.16);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-row {
+  border-top-color: rgba(57, 197, 187, 0.13);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-title {
+  letter-spacing: -0.015em;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-repo:hover,
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-repo:focus-visible {
+  background: linear-gradient(112deg, #39c5bb 0%, #0f948c 100%);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-input,
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-picker,
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-button {
+  border-color: rgba(57, 197, 187, 0.26);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--dsw-alias-bg-layer-1) 86%, #39c5bb 7%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-input:is(:focus, :focus-within) {
+  border-color: #39c5bb;
+  box-shadow: 0 0 0 2px rgba(57, 197, 187, 0.18);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-switch[data-on] {
+  background: linear-gradient(112deg, #39c5bb 0%, #0f948c 100%);
+  box-shadow: 0 0 10px -3px rgba(57, 197, 187, 0.6);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-segments:not(.dsh-claude-settings-tabs) {
+  background: color-mix(in srgb, #39c5bb 9%, var(--dsw-alias-bg-layer-1));
+  box-shadow: inset 0 0 0 1px rgba(57, 197, 187, 0.2);
+  border-radius: 10px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-segment {
+  border-radius: 8px;
+  color: color-mix(in srgb, var(--dsw-alias-label-secondary) 78%, #0f948c);
+  transition: var(--miku-transition-key);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-segment:hover:not([data-active]) {
+  background: var(--miku-wash-hover);
+  color: var(--dsw-alias-label-primary);
+  cursor: pointer;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-segment[data-active] {
+  color: #052f36;
+  font-weight: 600;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-segments:not(.dsh-claude-settings-tabs)[data-dsh-claude-pill]::before,
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-segments:not(.dsh-claude-settings-tabs) > .dsh-claude-segment[data-active] {
+  border-radius: 8px;
+  background: var(--miku-key-bg);
+  box-shadow: var(--miku-key-shadow);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-segments:not(.dsh-claude-settings-tabs)[data-dsh-claude-pill] > .dsh-claude-segment[data-active] {
+  background: transparent;
+  box-shadow: none;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-view-switch {
+  border-radius: 10px;
+  background: rgba(57, 197, 187, 0.09);
+  box-shadow: inset 0 0 0 1px rgba(57, 197, 187, 0.2);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-view-switch > :is([aria-checked="true"], [aria-selected="true"], [data-dsh-claude-part~="view-tab-active"]) {
+  color: #052f36;
+  background: linear-gradient(112deg, #8df3e8 0%, #39c5bb 100%);
+  box-shadow: 0 2px 8px -3px rgba(10, 122, 115, 0.58);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] :is(.dsh-claude-preview-card, .dsh-claude-palette-card, .dsh-claude-typeface-card) {
+  border-radius: 16px;
+  border-color: rgba(57, 197, 187, 0.25);
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.86) 0%, rgba(226, 249, 244, 0.82) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.82),
+    0 8px 22px -18px rgba(8, 101, 96, 0.5);
+  transition: border-color var(--dsh-claude-timing-feedback), box-shadow var(--dsh-claude-timing-feedback), background-color var(--dsh-claude-timing-feedback);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] :is(.dsh-claude-preview-card, .dsh-claude-palette-card, .dsh-claude-typeface-card) {
+  border-color: rgba(57, 197, 187, 0.2);
+  background: linear-gradient(155deg, rgba(21, 49, 54, 0.94) 0%, rgba(10, 30, 35, 0.96) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(141, 243, 232, 0.1),
+    0 10px 24px -18px rgba(0, 0, 0, 0.8);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] :is(.dsh-claude-preview-card:not(:disabled, [aria-disabled="true"], [data-active]), .dsh-claude-palette-card[role="button"]:not([data-active]), .dsh-claude-typeface-card:not([data-open])):hover {
+  border-color: rgba(57, 197, 187, 0.58);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.88),
+    0 10px 24px -16px rgba(57, 197, 187, 0.62);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] :is(.dsh-claude-preview-card[data-active], .dsh-claude-palette-card[data-active], .dsh-claude-typeface-card[data-open]) {
+  border-color: #0f948c;
+  box-shadow:
+    0 0 0 1px #39c5bb,
+    0 10px 26px -14px rgba(57, 197, 187, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-typeface-sample {
+  border-color: rgba(57, 197, 187, 0.22);
+  border-radius: 11px;
+  background:
+    radial-gradient(100% 120% at 100% 0%, rgba(57, 197, 187, 0.16) 0%, transparent 68%),
+    linear-gradient(145deg, rgba(252, 255, 254, 0.96), rgba(226, 248, 244, 0.9));
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] .dsh-claude-typeface-sample {
+  background:
+    radial-gradient(100% 120% at 100% 0%, rgba(57, 197, 187, 0.15) 0%, transparent 68%),
+    linear-gradient(145deg, #0d2429, #102e33);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] :is(.dsh-claude-settings-card-label, .dsh-claude-palette-card-name, .dsh-claude-typeface-name) {
+  font-weight: 600;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-palette-card-tag {
+  color: color-mix(in srgb, var(--dsw-alias-label-secondary) 64%, #e12885);
+  background: rgba(225, 40, 133, 0.09);
+  box-shadow: inset 0 0 0 1px rgba(225, 40, 133, 0.18);
+}
+
+/* Context-meter previews sit on a small Miku stage: aqua tracks and pie
+   remainder, a glass runway and console-style figures beside the ring. */
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-context-display-stage {
+  border-color: rgba(57, 197, 187, 0.22);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.68) 0%, rgba(222, 248, 243, 0.56) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] .dsh-claude-context-display-stage {
+  border-color: rgba(57, 197, 187, 0.2);
+  background: linear-gradient(145deg, rgba(16, 42, 47, 0.86) 0%, rgba(8, 26, 31, 0.9) 100%);
+  box-shadow: inset 0 1px 0 rgba(141, 243, 232, 0.1);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-context-sample-track {
+  stroke: rgba(15, 148, 140, 0.2);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] .dsh-claude-context-sample-track {
+  stroke: rgba(57, 197, 187, 0.22);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-context-sample-value {
+  font-family: var(--dsh-claude-font-code);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* The host settings dialog shares its frame with Miku's own settings. Its
+   navigation, outline keys, close key and cards inherit the same stage glass
+   without touching any host layout or control geometry. */
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] [role="dialog"] nav button[class*="_navCell"] {
+  border-radius: 12px;
+  color: color-mix(in srgb, var(--dsw-alias-label-primary) 90%, #0f948c);
+  transition: color var(--dsh-claude-timing-feedback), background-color var(--dsh-claude-timing-feedback), box-shadow var(--dsh-claude-timing-feedback);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] [role="dialog"] nav button[class*="_navCell"] {
+  color: color-mix(in srgb, var(--dsw-alias-label-primary) 90%, #8df3e8);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] [role="dialog"] nav button[class*="_navCell"]:hover {
+  color: #0a5960;
+  background: rgba(57, 197, 187, 0.08);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] [role="dialog"] nav button[class*="_navCell"]:hover {
+  color: #e8fffb;
+  background: rgba(57, 197, 187, 0.12);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] [role="dialog"] nav button[class*="_navCell"][class*="_active"] {
+  color: #0a5960;
+  background: linear-gradient(112deg, rgba(141, 243, 232, 0.42) 0%, rgba(57, 197, 187, 0.16) 100%);
+  box-shadow: inset 0 0 0 1px rgba(57, 197, 187, 0.3), 0 4px 12px -8px rgba(8, 101, 96, 0.45);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] [role="dialog"] nav button[class*="_navCell"][class*="_active"] {
+  color: #e8fffb;
+  background: linear-gradient(112deg, rgba(57, 197, 187, 0.3) 0%, rgba(57, 197, 187, 0.1) 100%);
+  box-shadow: inset 0 0 0 1px rgba(57, 197, 187, 0.32), 0 4px 12px -8px rgba(0, 0, 0, 0.55);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] [role="dialog"] button[class*="_close"] {
+  border-radius: 9px;
+  color: color-mix(in srgb, var(--dsw-alias-label-secondary) 76%, #0f948c);
+  transition: background-color var(--dsh-claude-timing-feedback), color var(--dsh-claude-timing-feedback);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] [role="dialog"] button[class*="_close"]:hover {
+  color: #0a5960;
+  background: rgba(57, 197, 187, 0.13);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] [role="dialog"] button[class*="_close"] {
+  color: color-mix(in srgb, var(--dsw-alias-label-secondary) 76%, #8df3e8);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] [role="dialog"] button[class*="_close"]:hover {
+  color: #e9fffc;
+  background: rgba(57, 197, 187, 0.17);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] [role="dialog"] button[class*="_button"][class*="_outline"] {
+  border-radius: 10px;
+  color: color-mix(in srgb, var(--dsw-alias-label-primary) 86%, #0f948c);
+  background: rgba(57, 197, 187, 0.07);
+  box-shadow: inset 0 0 0 1px rgba(57, 197, 187, 0.26);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] [role="dialog"] button[class*="_button"][class*="_outline"] {
+  color: color-mix(in srgb, var(--dsw-alias-label-primary) 84%, #8df3e8);
+  background: rgba(57, 197, 187, 0.11);
+  box-shadow: inset 0 0 0 1px rgba(57, 197, 187, 0.28);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] [role="dialog"] button[class*="_button"][class*="_outline"]:hover {
+  background: rgba(57, 197, 187, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(57, 197, 187, 0.42);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] [role="dialog"] [class*="_card"] {
+  border-color: rgba(57, 197, 187, 0.26);
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.6) 0%, rgba(226, 249, 244, 0.46) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 8px 20px -22px rgba(8, 101, 96, 0.38);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] [role="dialog"] [class*="_card"] {
+  border-color: rgba(57, 197, 187, 0.22);
+  background: linear-gradient(160deg, rgba(16, 43, 49, 0.78) 0%, rgba(8, 26, 31, 0.66) 100%);
+  box-shadow: inset 0 1px 0 rgba(141, 243, 232, 0.1), 0 8px 20px -22px rgba(0, 0, 0, 0.55);
+}

@@ -1,122 +1,54 @@
 <div align="center">
 
-# DSH Claude Style
+# Hatsune Miku · MIKU 39
 
-**A theme plugin that brings the look and feel of Claude Code Desktop to DeepSeek Harness.**
+**An unofficial Hatsune Miku fan theme for DeepSeek Harness**
 
-> **Your next Claude Code Desktop doesn't have to be Claude Code.**
-
-[![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
-[![简体中文](https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-red.svg)](README.md)
-[![version](https://img.shields.io/npm/v/dsh-claude-style?style=flat&label=version&color=D97757)](https://www.npmjs.com/package/dsh-claude-style)
-[![downloads](https://img.shields.io/npm/dm/dsh-claude-style?style=flat&label=downloads&color=D97757)](https://www.npmjs.com/package/dsh-claude-style)
-[![GitHub stars](https://img.shields.io/github/stars/Nwflower/dsh-claude-style?style=flat&label=%E2%98%85&color=08C)](https://github.com/Nwflower/dsh-claude-style)
+MIKU / 39 · a desktop stage for the electronic diva
 
 </div>
 
+This package is a fork of [dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) 0.23.4's MIT-licensed source. It keeps that theme's layout, motion and settings, and adds a Hatsune Miku brand style, palette and chibi mascot. It is a personal fan theme and has no affiliation with or endorsement from Crypton Future Media or DeepSeek.
+
 ## Preview
 
-Switch between Claude and DeepSeek styles under Theme style in plugin settings; light and dark modes follow the system. Appearance includes six built-in color presets — Claude, DeepSeek, Parchment, Forest, Dusk and Rose — and lets you edit presets or create, duplicate, rename and delete custom color schemes.
+[Light home](docs/miku/preview-light.png) · [Dark home](docs/miku/preview-dark.png) · [Seated idle](docs/miku/preview-sit.webp) · [Desk work](docs/miku/preview-working.webp) · [Pondering](docs/miku/preview-thinking.webp) · [Startled](docs/miku/preview-exclaim.webp) · [Stage song](docs/miku/preview-music.webp) · [Success finale](docs/miku/preview-happy.webp) · [Running icon](docs/miku/preview-running-icon.png) · [Status icons](docs/miku/preview-status-icons.png) · [Data palette](docs/miku/preview-data-palette.png) · [Turn rail · light](docs/miku/preview-nav-light.png) · [Turn rail · dark](docs/miku/preview-nav-dark.png) · [Host settings · light](docs/miku/preview-host-settings.png) · [Plugins](docs/miku/preview-pages-plugins.png) · [Plugin market](docs/miku/preview-pages-marketplace.png) · [Automations](docs/miku/preview-pages-automation.png) · [Context insight](docs/miku/preview-pages-context.png) · [Running options](docs/miku/preview-running-options.png) · [Theme settings](docs/miku/preview-settings.png) · [Dark settings](docs/miku/preview-settings-dark.png) · [Theme-style cards](docs/miku/preview-brand-cards.png) · [Context meter · light](docs/miku/preview-context-light.png) · [Context meter · dark](docs/miku/preview-context-dark.png) · [Motion previews · light](docs/miku/preview-motion-light.png) · [Motion previews · dark](docs/miku/preview-motion-dark.png) · [Settings tabs · light](docs/miku/preview-settings-tabs.png) · [Settings tabs · dark](docs/miku/preview-settings-tabs-dark.png) · [Narrow window](docs/miku/preview-narrow.png) · [Narrow 390 · light](docs/miku/preview-narrow-light-390.png) · [Narrow 390 · dark](docs/miku/preview-narrow-dark-390.png) · [Narrow 560](docs/miku/preview-narrow-light-560.png)
 
-### Claude
+## What is in the theme
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/screenshots/claude-home-light.png" alt="Claude style, Code home (light)" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/screenshots/claude-home-dark.png" alt="Claude style, Code home (dark)" /></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/screenshots/claude-conversation-light.png" alt="Claude style, conversation view (light)" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/screenshots/claude-conversation-dark.png" alt="Claude style, conversation view (dark)" /></td>
-  </tr>
-</table>
+- **Brand style** — Settings → Hatsune Miku → Theme style now offers a third card beside DeepSeek and Claude. It uses an original `39` + twin-tail mark and a Chinese/English wordmark.
+- **MIKU palette** — a pale teal light canvas and a deep ink-teal dark canvas. The `#39C5BB` brand colour is the starting point; links and text use darker, contrast-checked teals and magenta is reserved for small accents. The default context-meter ramp now runs from aqua through iris to magenta, and the pie, ring, percentage readout and popover share those colours in place of the old red-brown warning tones. Ten categorical colours move from aqua and ice blue through iris, magenta, mint and coral; both themes pass contrast and colour-distance checks and drive the home model stats, heat grid, context legend, chips and session-detail cards, while warnings and errors keep the host's semantic colours. Light and dark follow the system and the palette manager still works.
+- **Hatsune Miku typography** — Appearance → Typefaces gains a **Miku** preset as the default. It uses the bundled Inter for display, prose and UI and JetBrains Mono for code and readouts, so it no longer depends on the optional Anthropic faces or shows the missing-font note. The old Claude, system-sans, host-default and custom stacks remain selectable.
+- **A full stage** — the light canvas layers pale aqua and magenta lights over a fine grid, and the dark canvas is an ink-teal night with a dotted field. The home headline becomes a bold aqua gradient; the dashboard, stat tiles and heat grid become glass and aqua steps; the sidebar's New conversation key is a lit aqua CTA and the chosen row gets an aqua bar and gradient; menus and popovers carry an aqua rim, twin-tail gradient crest and glass fill; settings cards, switches and segments share the same luminous aqua keys.
+- **Hatsune Miku settings tabs** — the six tabs sit on a frosted aqua mixing deck with a `39` emblem and a small `MIKU` wordmark on the left. The active tab rides a luminous aqua slider with a frosted icon tile, punctuated by a magenta dot. Narrow columns fold the tabs into a 3×2 grid; switching to Claude or DeepSeek restores the neutral segmented strip.
+- **Narrow screens and phones** — below 480 pixels the theme-style preview cards become one column while the six settings tabs stay 3×2 and segmented controls wrap in their rows. The search category strip scrolls sideways, footer shortcuts wrap and the input stays at least 16 pixels so mobile browsers do not zoom. Conversation view tabs keep the host's overflow menu, composer controls follow the host's own narrow ladder, the Miku mascot scales to 84% and steps up to the composer's top edge, and status icons shrink to 18 pixels.
+- **Host settings dialog** — the account-and-balance, general settings and other host pages get the same aqua mixing desk on the left: the current page rides a luminous aqua pill and hovering leaves a thin wash. The Open config file key turns into aqua glass, the close key gets a soft hover, and account and settings cards share fine aqua rims and a light glass fill while tabs, inputs and switches keep their host behaviour.
+- **Plugins, market and statistics pages** — the Plugins page turns its Installed / Plugin market / Connectors / Discover tabs, experimental list, icon tiles and buttons into aqua glass with gradient selection. The plugin market gets a glass head, search field, category pills, catalogue cards, install keys and pager. Automation filters, search fields and task rows, and the context-insight metric cards, range controls, session cards and charts all adopt the Miku palette; chart series read the same ten-colour data disk as the dashboard. The code-review split pane, empty hint and semantic error notices sit on the same pale glass background.
+- **Conversation, input and stage motion** — the hero and in-chat composer get an aqua-to-magenta light strip, an aqua focus halo and an aqua send key with a magenta stop key; user bubbles are aqua-glass lyric bubbles, while quotes, inline code, code blocks, tables, tool and process rows and question cards follow the same palette. While generating, the three-dot loader, sweep and gradient wash, sidebar running lamp and ring, running-title glint, overtime badge, message-arrival motion, glow-stick caret and context ring all switch to Miku's aqua, ice and magenta. On a running conversation the old breathing dot at the left is now a tiny twin-tail Miku icon that hops from side to side, with her headset and a magenta note still readable at 20 pixels; an unread answer gets a twinkling smiling icon, and a question waiting for the reader gets a tilted, questioning one, with a magenta note ahead of the overtime badge. The top Conversation / Trace / Context / Team / Statistics tabs get a short aqua-to-magenta underline, the settled turn capsule becomes a light stage strip, and the search pane, consent pill, top effort chip and back-to-end button share the same glass and magenta accents. The Motion settings card shows the running choice as **Miku icon**, while the spinning ring and title shimmer options keep their own looks. Streamed answers fade in through aqua before settling into their reading colour, and every motion still honours the Reduced animation setting.
+- **Animated chibi Miku mascot** — the composer's top edge shows a frame-by-frame character rigged from the user's pose references. The pack contains 14 actions and 340 frames: idle, dozing and waking use the seated reference with boots dangling and gently swinging; work states all share the desk scene — focused writing (`working`) with a scribbling pen hand and nodding head, chin-on-hand pondering (`thinking`) with a tilted head and thought sparkles, and startled exclamation (`error`, also used for notifications) with raised hands, wide eyes, a sweat drop and a popping exclamation mark; the typing state now also uses desk writing instead of the retired holographic keyboard. Stage song uses the microphone pose with a grooving sway, a light bounce and floating notes; the success finale uses the peace-sign pose with closed-eye cheer, hops and floating hearts and sparkles. Humming, curious head tilt, poke, giggle tickle and dangling drag complete the set. All 30 scenes map onto these 14 actions; while idle she rotates between humming, a curious tilt and a little walk, and while waiting for the reader she tilts her head curiously. Working, thinking, errors, sleep and dragging keep their own poses, and hidden pages or Reduced motion suppress the idle extras.
+- **Existing personalisation remains** — the username `AKKO`, Sodium rendering and the other Claude Style settings continue to work. Claude and DeepSeek styles remain available for switching back.
+- **Turn navigation and auxiliary panels** — the left turn rail becomes a small aqua setlist: resting ticks fade from aqua to ice, the current turn carries an aqua-to-magenta tick and soft glow, and its hover card uses the same marks. Retract, edit, rerun and history buttons become aqua-glass keys while delete keeps the host's error red; rewind and revision-history dialogs, the mascot balance bubble, the character workshop and the studio share the same glass, twin-tail gradient crest and monospaced figures. The inline message editor adds an aqua focus halo and caret with a thin-glass cancel pill and an aqua-gradient save key; revision rows, hover wash and the current-version mark follow the same palette.
 
-> Code home above, conversation view below; light on the left, dark on the right.
+## Use
 
-### DeepSeek
+Requires dsh ≥ 0.2.2-rc.3 (verified on 0.3.0-rc.4). Enable one theme at a time; restart DeepSeek Harness after installing or switching.
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/screenshots/deepseek-home-light.png" alt="DeepSeek style, Code home (light)" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/screenshots/deepseek-home-dark.png" alt="DeepSeek style, Code home (dark)" /></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/screenshots/deepseek-conversation-light.png" alt="DeepSeek style, conversation view (light)" /></td>
-    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/screenshots/deepseek-conversation-dark.png" alt="DeepSeek style, conversation view (dark)" /></td>
-  </tr>
-</table>
+1. After enabling the plugin, quit DeepSeek Harness completely and open it again if the previous theme or the host default UI is still showing. The first install needs one full restart.
+2. Open **Settings → Hatsune Miku → Theme style** and pick **Hatsune Miku**. The palette follows the brand by default; if a colour card was pinned before, use the toast's “Follow brand” action after choosing the theme.
+3. If an older font choice is still stored, open **Settings → Hatsune Miku → Appearance → Typefaces** and confirm **Miku** is selected; the legacy Claude faces remain available under Claude.
+4. The local install has already imported `miku-pack` and pinned it. On a new installation, open **Settings → Hatsune Miku → Appearance → Mascot → Open Mascot Workshop**, import this package's `miku-pack/` directory, then click the character card to pin it. “Follow brand” uses the pack in the Hatsune Miku style.
 
-> Deepy the pixel whale stands on the input box across eight states:
+## Roll back
 
-<table>
-  <tr>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/gifs/idle.gif" width="120" alt="Idle" /><br />Idle</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/gifs/thinking.gif" width="120" alt="Thinking" /><br />Thinking</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/gifs/typing.gif" width="120" alt="Answering and calling tools" /><br />Answering and calling tools</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/gifs/conducting.gif" width="120" alt="Conducting subagents" /><br />Conducting subagents</td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/gifs/notification.gif" width="120" alt="Waiting on you" /><br />Waiting on you</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/gifs/error.gif" width="120" alt="Failed" /><br />Failed</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/gifs/happy.gif" width="120" alt="Finished" /><br />Finished</td>
-    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Nwflower/dsh-claude-style/master/docs/gifs/sleeping.gif" width="120" alt="Asleep" /><br />Asleep</td>
-  </tr>
-</table>
+Both themes take over the whole page, so only one is enabled at a time. To return to Claude Style:
 
-## Local mascot packs
+1. Disable `dsh-miku-style` in Settings → Plugins.
+2. Enable `dsh-claude-style` again (its local configuration is kept).
 
-Import a directory or ZIP under Appearance → Mascot to pin a local character or switch by model. Packs reuse existing scenes with default action rotation, ping-pong frames, clips, a shared reference height and optional audio. The plugin bundles no third-party character artwork and executes no pack code. See [Local mascot packs](docs/MASCOT-PACKS.md) for the format and storage contract.
+The pack and theme configuration remain on disk for another switch.
 
-## Installation
+## Artwork and licence
 
-Add the package name from the official Plugins page, or install from a terminal:
-
-```
-dsh-claude-style
-```
-
-```bash
-dsh plugin --profile web add dsh-claude-style                    # npm package (recommended)
-dsh plugin --profile web add Nwflower/dsh-claude-style#dist      # GitHub release branch
-```
-
-Also available from the [plugin market](https://github.com/dsh-market/dsh-market) or the Skin Center of dsh-web-all. Enable one theme at a time; dsh ≥ 0.2.2-rc.3 is required (verified on 0.3.0-rc.4), and restart DeepSeek Harness after installing.
-
-## Fonts
-
-> Anthropic Sans, Anthropic Serif and Anthropic Mono have no public release; this repository only offers personal-study [copies](https://github.com/Nwflower/dsh-claude-style/tree/master/packages/assets/src/fonts/anthropic).
-
-To enable them, install the `.ttf` files on your system, or copy them into `$DSH_HOME/dsh-claude-style/fonts/` and reload the page.
-
-## Documentation
-
-| Document | Contents |
-| --- | --- |
-| [Architecture](https://github.com/Nwflower/dsh-claude-style/blob/master/docs/ARCHITECTURE.md) | Repository layout, engine and half boundaries, cross-module invariants |
-| [Design tokens](https://github.com/Nwflower/dsh-claude-style/blob/master/docs/STYLE.md) | Palette, typography, shape, motion and layer rules |
-| [Architecture decisions](https://github.com/Nwflower/dsh-claude-style/blob/master/docs/adr/README.md) | One page per direction: background, decision, consequences, revisiting conditions |
-| [Changelog](docs/CHANGELOG.md) | Version history |
-| [Contributing](https://github.com/Nwflower/dsh-claude-style/blob/master/CONTRIBUTING.md) | Contribution flow and change-fragment format |
-
-## License
-
-Except where otherwise stated, this repository is licensed under MIT (see [LICENSE](LICENSE)).
-
-The Sodium rendering engine is licensed under the [PolyForm Shield License 1.0.0](packages/client/src/features/sodium/LICENSE). Third-party code and asset notices are listed in [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md).
-
-## Acknowledgements
-
-- "Sodium" (钠) is named after Minecraft's [Sodium](https://github.com/CaffeineMC/sodium) rendering mod; this plugin is not affiliated with it.
-- The message navigator follows SherUnlocked-4869's [dsh-plugin-msg-nav](https://github.com/SherUnlocked-4869/dsh-plugin-msg-nav) (MIT).
-- The animation frames of Deepy the pixel whale come from the Deepy whale theme pack drawn by calmly-eating-bugs ([@wp3171216237](https://github.com/wp3171216237)), and ship with the plugin by the author's permission; GIFs of all 20 animations are in [docs/gifs/](https://github.com/Nwflower/dsh-claude-style/tree/master/docs/gifs).
-- The whale girl pixel emoji set came with issue #224.
-- The enhanced animations in the conversation area are modified from [dsh-chat-ux](https://github.com/alm-allen/dsh-chat-ux) (MIT).
-- Clawd is a character of Anthropic. Its frames are not covered by the MIT license (see [LICENSE](LICENSE)). This plugin is an unofficial fan work, not affiliated with or endorsed by Anthropic.
-
-## Related projects
-
-> Want to import your Claude Code / Codex session history into DSH and keep the conversation going? Try the author's companion plugin [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import).
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=Nwflower/dsh-claude-style&type=Date)](https://star-history.com/#Nwflower/dsh-claude-style&Date)
+- The code is based on `dsh-claude-style` 0.23.4 under MIT; its copyright notices and third-party notices remain in `docs/NOTICE.md` and `docs/THIRD_PARTY_NOTICES.md`.
+- The Hatsune Miku character design comes from the user-supplied reference sheet; the animated frames are drawn from it by `scripts/art/draw-miku.py` using layered rigging. `docs/miku/reference-sheet.png` is kept for visual comparison and is not part of the pack. `miku-mark.svg`, `miku-word.svg` and the MIKU palette were made for this theme. No official logo is included. Hatsune Miku is a character of Crypton Future Media; this theme is for personal, non-commercial use. Check Crypton's current derivative-work terms before publishing it.
+- Bundled fonts keep the upstream SIL OFL licences. The special notes for Anthropic's fonts, Clawd and Deepy are in the upstream notices.

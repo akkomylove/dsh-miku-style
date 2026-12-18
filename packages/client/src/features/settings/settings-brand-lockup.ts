@@ -3,7 +3,7 @@ import { BRAND_IMAGE_MAX_BYTES, BRAND_IMAGE_TYPES } from '@dsh-claude-style/cont
 import type { BrandImageKind } from '@dsh-claude-style/contracts/brand'
 import { brandingSlot, brandingVendorOf, withBrandingAsset } from '@dsh-claude-style/contracts/branding-presets'
 import type { BrandingAppearance, BrandingPreset } from '@dsh-claude-style/contracts/branding-presets'
-import { BRAND_CLAUDE, BRAND_NAME_MAX } from '../../constants'
+import { BRAND_NAME_MAX } from '../../constants'
 import { removeBrandingPresetAsset, uploadBrandingPresetAsset } from '../../shared/custom-brand'
 import type { BrandImage } from '../../shared/custom-brand'
 import { readPrefs, savePrefs } from '../../core/prefs'
@@ -204,7 +204,7 @@ export function BrandLockup(props: { prefs: Prefs, id: string, mode: BrandingApp
 
   return React.createElement(
     'div',
-    { className: 'dsh-claude-brand-lockup', 'data-brand': prefs.brand === BRAND_CLAUDE ? 'claude' : 'deepseek' },
+    { className: 'dsh-claude-brand-lockup', 'data-brand': prefs.brand },
     fixed ? null : SeatPicker({ seat: mark }),
     fixed ? null : SeatPicker({ seat: word }),
     React.createElement(

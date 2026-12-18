@@ -1,0 +1,220 @@
+/* Miku's settings deck: a frosted aqua stage, a 39 crest and a luminous
+   sliding spotlight. The neutral segment strip stays untouched for the other
+   brands. */
+body[data-dsh-claude-style] .dsh-claude-settings-strip-crest {
+  display: none;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-strip {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-sizing: border-box;
+  padding: 5px 5px 5px 8px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid color-mix(in srgb, #39c5bb 30%, var(--dsw-alias-border-l1));
+  border-radius: 16px;
+  background:
+    radial-gradient(118px 112px at 97% -18%, rgba(57, 197, 187, 0.3) 0%, transparent 72%),
+    radial-gradient(110% 170% at 4% -20%, rgba(57, 197, 187, 0.2) 0%, transparent 58%),
+    linear-gradient(112deg, color-mix(in srgb, #39c5bb 10%, var(--dsw-alias-bg-layer-2)) 0%, var(--dsw-alias-bg-layer-2) 48%, color-mix(in srgb, #39c5bb 8%, var(--dsw-alias-bg-layer-1)) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 12px 26px -18px rgba(0, 0, 0, 0.8);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"]:not([data-ds-dark-theme]) .dsh-claude-settings-strip {
+  border-color: color-mix(in srgb, #39c5bb 46%, var(--dsw-alias-border-l1));
+  background:
+    radial-gradient(118px 112px at 97% -18%, rgba(57, 197, 187, 0.25) 0%, transparent 72%),
+    radial-gradient(110% 170% at 4% -20%, rgba(57, 197, 187, 0.24) 0%, transparent 58%),
+    linear-gradient(112deg, color-mix(in srgb, #39c5bb 19%, var(--dsw-alias-bg-layer-1)) 0%, color-mix(in srgb, var(--dsw-alias-bg-layer-1) 94%, #ffffff) 46%, color-mix(in srgb, #39c5bb 14%, var(--dsw-alias-bg-layer-1)) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 10px 24px -18px rgba(8, 110, 105, 0.62);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-strip::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-strip::before {
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(57, 197, 187, 0.38) 0.7px, transparent 0.85px);
+  background-size: 9px 9px;
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.55) 26%, transparent 54%, transparent 74%, rgba(0, 0, 0, 0.5) 100%);
+  mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.55) 26%, transparent 54%, transparent 74%, rgba(0, 0, 0, 0.5) 100%);
+  opacity: 0.42;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"]:not([data-ds-dark-theme]) .dsh-claude-settings-strip::before {
+  background-image: radial-gradient(circle, rgba(15, 148, 140, 0.36) 0.7px, transparent 0.85px);
+  opacity: 0.46;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-strip-crest {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  padding-right: 8px;
+  border-right: 1px solid color-mix(in srgb, #39c5bb 28%, transparent);
+  font-family: var(--dsw-font-family);
+  line-height: 1;
+  user-select: none;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-strip-emblem {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  color: #052f36;
+  background: radial-gradient(circle at 32% 24%, #e8fffb 0%, #8cf3e7 28%, #39c5bb 72%, #16a99f 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.58),
+    0 2px 7px rgba(10, 122, 115, 0.38);
+  font-size: calc(10px * var(--dsh-claude-interface-font-scale, 1));
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-strip-word {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: color-mix(in srgb, var(--dsw-alias-label-primary) 70%, var(--dsw-alias-brand-primary));
+  font-size: calc(9px * var(--dsh-claude-interface-font-scale, 1));
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-strip-word::after {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #e12885;
+  box-shadow: 0 0 0 2px rgba(225, 40, 133, 0.14);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 0;
+  min-width: 0;
+  gap: 4px;
+  padding: 0;
+  border-radius: 12px;
+  background: transparent;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs > [role="tab"] {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  box-sizing: border-box;
+  height: 34px;
+  padding: 0 7px;
+  border-radius: 12px;
+  color: color-mix(in srgb, var(--dsw-alias-label-primary) 72%, var(--dsw-alias-brand-primary));
+  background: transparent;
+  box-shadow: none;
+  font-size: inherit;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  transition: var(--miku-transition-key);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs > [role="tab"]:hover:not([data-active]) {
+  color: var(--dsw-alias-label-primary);
+  background: rgba(255, 255, 255, 0.52);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.66);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] .dsh-claude-settings-tabs > [role="tab"]:hover:not([data-active]) {
+  background: rgba(57, 197, 187, 0.11);
+  box-shadow: inset 0 0 0 1px rgba(57, 197, 187, 0.2);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs > [role="tab"] .dsh-claude-settings-tab-icon {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  padding: 4px;
+  box-sizing: content-box;
+  vertical-align: middle;
+  border: 1px solid rgba(57, 197, 187, 0.24);
+  border-radius: 7px;
+  background: rgba(57, 197, 187, 0.08);
+  transition:
+    background-color var(--dsh-claude-timing-feedback),
+    border-color var(--dsh-claude-timing-feedback),
+    color var(--dsh-claude-timing-feedback);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs > [role="tab"]:hover:not([data-active]) .dsh-claude-settings-tab-icon {
+  border-color: rgba(57, 197, 187, 0.38);
+  background: rgba(57, 197, 187, 0.16);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs > [role="tab"]:focus-visible {
+  outline: 2px solid var(--dsw-focus-ring-color, var(--dsw-alias-state-business-primary));
+  outline-offset: 1px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs > [role="tab"][data-active] {
+  color: #052f36;
+  font-weight: 600;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs > [role="tab"][data-active],
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs[data-dsh-claude-pill]::before {
+  background:
+    radial-gradient(120% 160% at 16% -18%, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0.18) 34%, transparent 58%),
+    linear-gradient(112deg, #8df3e8 0%, #5bdbd1 44%, #39c5bb 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.52),
+    inset 0 -1px 0 rgba(4, 104, 99, 0.2),
+    0 4px 12px -4px rgba(10, 122, 115, 0.55),
+    0 0 0 1px rgba(10, 122, 115, 0.3);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs[data-dsh-claude-pill]::before {
+  border-radius: 12px;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"][data-ds-dark-theme] .dsh-claude-settings-tabs[data-dsh-claude-pill]::before {
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.55),
+    inset 0 -1px 0 rgba(4, 104, 99, 0.24),
+    0 5px 16px -4px rgba(57, 197, 187, 0.62),
+    0 0 0 1px rgba(100, 232, 219, 0.42);
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs[data-dsh-claude-pill] > [role="tab"][data-active] {
+  background: transparent;
+  box-shadow: none;
+}
+
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-settings-tabs > [role="tab"][data-active] .dsh-claude-settings-tab-icon {
+  color: #063d43;
+  border-color: rgba(255, 255, 255, 0.54);
+  background: rgba(255, 255, 255, 0.42);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}

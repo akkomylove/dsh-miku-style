@@ -50,8 +50,11 @@ test('context ramp evaluates default, classic and custom OKLCH stops and guarant
   const highDark = evaluateContextRamp(92, 'default', '', true)
   expect(lowDark.span).toBe(RAMP_SPAN_LOW)
   expect(highDark.span).toBe(RAMP_SPAN_HIGH)
-  expect(lowDark.graphic).toBe('#6faf73')
-  expect(highDark.graphic).toBe('#d5746a')
+  expect(lowDark.graphic).toBe('#39c5bb')
+  expect(highDark.graphic).toBe('#ff6fa9')
+  const highLight = evaluateContextRamp(94, 'default', '', false)
+  expect(highLight.graphic).toBe('#c51f74')
+  expect(contrastRatio(highLight.ink, '#f4fbfa')).toBeGreaterThanOrEqual(3.5)
 
   const classicLightYellow = evaluateContextRamp(78, 'classic', '', false)
   expect(classicLightYellow.graphic).toBe('#fbb315')

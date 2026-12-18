@@ -11,6 +11,7 @@ export default {
   stylesheets: [
     { file: 'settings.css', rank: 310 },
     { file: 'settings-zoom.css', rank: 311 },
+    { file: 'settings-tabs-miku.css', rank: 312 },
     { file: 'settings-cards.css', rank: 315 },
     { file: 'settings-brand-lockup.css', rank: 316 },
     { file: 'settings-brand.css', rank: 319 },

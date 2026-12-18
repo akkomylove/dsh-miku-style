@@ -36,18 +36,20 @@ export const BILLING_CHOICES = [BILLING_OFF, ...CURRENCIES] as const
 export const BRAND_CLAUDE = 'claude'
 /** DeepSeek branding keeps the host brand area and selects the DeepSeek palette and mascot. */
 export const BRAND_DEEPSEEK = 'deepseek'
+/** Hatsune Miku fan theme: teal palette, twin-tail mark and the local Miku mascot pack. */
+export const BRAND_MIKU = 'miku'
 /** The stored `off` value that maps to the DeepSeek brand. */
 export const BRAND_DEEPSEEK_LEGACY = 'off'
-export const BRANDS = [BRAND_CLAUDE, BRAND_DEEPSEEK] as const
+export const BRANDS = [BRAND_CLAUDE, BRAND_DEEPSEEK, BRAND_MIKU] as const
 
 /**
  * The built-in colour presets (D97), one id per colour card in
  * packages/client/src/theme/tokens.json; the build fails when the two disagree.
  */
-export const PALETTE_PRESETS = ['claude', 'deepseek', 'parchment', 'forest', 'dusk', 'rose'] as const
+export const PALETTE_PRESETS = ['claude', 'deepseek', 'miku', 'parchment', 'forest', 'dusk', 'rose'] as const
 export type PalettePreset = typeof PALETTE_PRESETS[number]
 /** The preset each brand paints while the selection follows the brand. */
-export const BRAND_DEFAULT_PRESETS = { [BRAND_CLAUDE]: 'claude', [BRAND_DEEPSEEK]: 'deepseek' } as const satisfies Record<typeof BRANDS[number], PalettePreset>
+export const BRAND_DEFAULT_PRESETS = { [BRAND_CLAUDE]: 'claude', [BRAND_DEEPSEEK]: 'deepseek', [BRAND_MIKU]: 'miku' } as const satisfies Record<typeof BRANDS[number], PalettePreset>
 
 /**
  * The selected colour scheme (D97): `brand` follows the selected brand's default
@@ -108,11 +110,12 @@ export const PROCESS_ROWS_LAYOUTS = [PROCESS_ROWS_FLAT, PROCESS_ROWS_COLUMN] as 
 export const PALETTE_CLAUDE = 'claude'
 export const PALETTE_HOST = 'host'
 export const PALETTES = [PALETTE_CLAUDE, PALETTE_HOST] as const
-/** Who sets the type: the skin's Claude faces, one system sans stack, or the host's own tokens. */
+/** Who sets the type: the bundled Miku faces, the old Claude faces, one system sans stack, or the host's own tokens. */
+export const TYPEFACE_MIKU = 'miku'
 export const TYPEFACE_CLAUDE = 'claude'
 export const TYPEFACE_SYSTEM = 'system'
 export const TYPEFACE_HOST = 'host'
-export const TYPEFACES = [TYPEFACE_CLAUDE, TYPEFACE_SYSTEM, TYPEFACE_HOST] as const
+export const TYPEFACES = [TYPEFACE_MIKU, TYPEFACE_CLAUDE, TYPEFACE_SYSTEM, TYPEFACE_HOST] as const
 
 /** The mascot on the composer, chosen apart from the brand: follow the brand, pick one of the three, or show none. */
 export const MASCOT_BRAND = 'brand'
@@ -297,7 +300,7 @@ export type PrefSpec = BooleanSpec | ChoiceSpec | TextSpec | ColorSpec | ListSpe
  * clamping here keeps legacy or invalid values from preventing startup.
  */
 export const PREFS = {
-  brand: { type: 'choice', values: BRANDS, default: BRAND_CLAUDE, legacy: { [BRAND_DEEPSEEK_LEGACY]: BRAND_DEEPSEEK } },
+  brand: { type: 'choice', values: BRANDS, default: BRAND_MIKU, legacy: { [BRAND_DEEPSEEK_LEGACY]: BRAND_DEEPSEEK } },
   brandName: { type: 'text', default: '', max: BRAND_NAME_MAX },
   /** The ink of the brand's own art while the brand marks follow the theme style; a preset carries its own. */
   brandInk: { type: 'choice', values: BRAND_INKS, default: BRAND_INK_ORIGINAL },
@@ -369,7 +372,7 @@ export const PREFS = {
   palette: { type: 'choice', values: PALETTES, default: PALETTE_CLAUDE },
   /** The background fill's opacity as a percentage, between BACKGROUND_OPACITY_MIN and BACKGROUND_OPACITY_MAX. */
   backgroundOpacity: { type: 'text', default: BACKGROUND_OPACITY_DEFAULT, max: 3 },
-  typeface: { type: 'choice', values: TYPEFACES, default: TYPEFACE_CLAUDE },
+  typeface: { type: 'choice', values: TYPEFACES, default: TYPEFACE_MIKU },
   /** Prioritized custom font families prepended to each typography role; empty follows `typeface`. */
   fontProse: { type: 'list', default: [], max: FONT_STACK_MAX, entryMax: FONT_NAME_MAX, drop: [] },
   fontUi: { type: 'list', default: [], max: FONT_STACK_MAX, entryMax: FONT_NAME_MAX, drop: [] },

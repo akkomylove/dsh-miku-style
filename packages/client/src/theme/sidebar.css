@@ -7,11 +7,11 @@
    Sizing: an 18px cap height to match the shipped brandName box, the wordmark's
    width read from that height through the artwork's aspect ratio (its viewBox,
    512.22 × 121.54, packages/assets/src/brand/claude-word.svg). */
-body[data-dsh-claude-style][data-dsh-claude-brand="claude"] :is([data-dsh-claude-part~="brand-mark"], [data-dsh-claude-part~="rail-mark"]) > * {
+body[data-dsh-claude-style]:is([data-dsh-claude-brand="claude"], [data-dsh-claude-brand="miku"]) :is([data-dsh-claude-part~="brand-mark"], [data-dsh-claude-part~="rail-mark"]) > * {
   display: none !important;
 }
 
-body[data-dsh-claude-style][data-dsh-claude-brand="claude"] :is([data-dsh-claude-part~="brand-mark"], [data-dsh-claude-part~="rail-mark"])::before {
+body[data-dsh-claude-style]:is([data-dsh-claude-brand="claude"], [data-dsh-claude-brand="miku"]) :is([data-dsh-claude-part~="brand-mark"], [data-dsh-claude-part~="rail-mark"])::before {
   content: "";
   display: block;
   flex: none;
@@ -21,32 +21,32 @@ body[data-dsh-claude-style][data-dsh-claude-brand="claude"] :is([data-dsh-claude
   background-size: contain;
 }
 
-/* Claude (default): starburst mark + the Claude wordmark. The mask values are
-   the shared ones (shared/masked.css). */
-body[data-dsh-claude-style][data-dsh-claude-brand="claude"] :is([data-dsh-claude-part~="brand-mark"], [data-dsh-claude-part~="rail-mark"])::before {
+/* Claude and Miku: their mark and wordmark, each an alpha mask. The mask values
+   come from the brand variables in shared/masked.css. */
+body[data-dsh-claude-style]:is([data-dsh-claude-brand="claude"], [data-dsh-claude-brand="miku"]) :is([data-dsh-claude-part~="brand-mark"], [data-dsh-claude-part~="rail-mark"])::before {
   width: 18px;
   height: 18px;
-  -webkit-mask: var(--dsh-claude-mask-claude-mark);
-  mask: var(--dsh-claude-mask-claude-mark);
+  -webkit-mask: var(--dsh-claude-brand-mask-mark);
+  mask: var(--dsh-claude-brand-mask-mark);
 }
 
-body[data-dsh-claude-style][data-dsh-claude-brand="claude"] [data-dsh-claude-part~="brand-identity"] > [data-dsh-claude-part~="brand-name"] > * {
+body[data-dsh-claude-style]:is([data-dsh-claude-brand="claude"], [data-dsh-claude-brand="miku"]) [data-dsh-claude-part~="brand-identity"] > [data-dsh-claude-part~="brand-name"] > * {
   display: none !important;
 }
 
-body[data-dsh-claude-style][data-dsh-claude-brand="claude"] [data-dsh-claude-part~="brand-identity"] > [data-dsh-claude-part~="brand-name"]::before {
+body[data-dsh-claude-style]:is([data-dsh-claude-brand="claude"], [data-dsh-claude-brand="miku"]) [data-dsh-claude-part~="brand-identity"] > [data-dsh-claude-part~="brand-name"]::before {
   content: "";
   display: block;
   flex: none;
   background-color: var(--dsh-claude-logo-ink);
 }
 
-body[data-dsh-claude-style][data-dsh-claude-brand="claude"] [data-dsh-claude-part~="brand-identity"] > [data-dsh-claude-part~="brand-name"]::before {
+body[data-dsh-claude-style]:is([data-dsh-claude-brand="claude"], [data-dsh-claude-brand="miku"]) [data-dsh-claude-part~="brand-identity"] > [data-dsh-claude-part~="brand-name"]::before {
   width: calc(18px * 512.22 / 121.54);
   max-width: 100%;
   height: 18px;
-  -webkit-mask: var(--dsh-claude-mask-claude-word);
-  mask: var(--dsh-claude-mask-claude-word);
+  -webkit-mask: var(--dsh-claude-brand-mask-word);
+  mask: var(--dsh-claude-brand-mask-word);
 }
 
 /* DeepSeek: the host's own whale and wordmark in DeepSeek's brand blue, or in

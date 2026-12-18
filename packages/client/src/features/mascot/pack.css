@@ -104,3 +104,20 @@ body[data-dsh-claude-style] .dsh-claude-pack-settings :is(button, input):focus-v
   outline: 2px solid var(--dsw-focus-ring-color, var(--dsw-alias-state-business-primary));
   outline-offset: 2px;
 }
+
+/* The seated Miku actions use 480×640 frames: the hip rests on the composer's
+   top edge at the root's foot line, and the boots hang below the 120 px mascot
+   window. The taller sheet is why the crop must stop clipping for those
+   actions; the sprite's own frame-sized window still hides neighbouring cells. */
+body[data-dsh-claude-style] .dsh-claude-pack[data-pack="miku"]:is(
+  [data-animation="idle"], [data-animation="sleeping"], [data-animation="waking"]
+) .dsh-claude-pack-crop {
+  overflow: visible;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+body[data-dsh-claude-style] .dsh-claude-pack[data-pack="miku"]:is(
+  [data-animation="idle"], [data-animation="sleeping"], [data-animation="waking"]
+) {
+  z-index: 9;
+}

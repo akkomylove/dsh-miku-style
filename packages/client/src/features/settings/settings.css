@@ -17,8 +17,8 @@ body[data-dsh-claude-style] button[data-dsh-section="claude-style"]::before {
   width: 16px;
   height: 16px;
   background-color: currentColor;
-  -webkit-mask: var(--dsh-claude-mask-claude-mark);
-  mask: var(--dsh-claude-mask-claude-mark);
+  -webkit-mask: var(--dsh-claude-mask-miku-mark);
+  mask: var(--dsh-claude-mask-miku-mark);
 }
 
 body[data-dsh-claude-style]:not([data-ds-dark-theme]) button[data-dsh-section="claude-style"]::before {

@@ -44,6 +44,9 @@ body[data-dsh-claude-style] .dsh-claude-account-avatar {
 body[data-dsh-claude-style][data-dsh-claude-brand="deepseek"] .dsh-claude-account-avatar {
   background-image: var(--dsh-claude-image-deepseek-mark);
 }
+body[data-dsh-claude-style][data-dsh-claude-brand="miku"] .dsh-claude-account-avatar {
+  background-image: var(--dsh-claude-image-miku-mark);
+}
 /* The reader's own mark takes that place under either brand (D97). Tinted, it
    is a shape in the ink the image-colour choice names on a layer of its own: a
    mask on the avatar itself would cut the account photo layered over it to the

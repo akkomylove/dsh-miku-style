@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { BRAND_CLAUDE, BRAND_DEEPSEEK, INTERFACE_FONT_SIZE_DEFAULT, INTERFACE_FONT_SIZE_MAX, INTERFACE_FONT_SIZE_MIN, PAGE_ZOOM_DEFAULT, PAGE_ZOOM_MAX, PAGE_ZOOM_MIN, PALETTE_COLORING_BRAND, USERNAME_MAX } from '../../constants'
+import { BRAND_CLAUDE, BRAND_DEEPSEEK, BRAND_MIKU, INTERFACE_FONT_SIZE_DEFAULT, INTERFACE_FONT_SIZE_MAX, INTERFACE_FONT_SIZE_MIN, PAGE_ZOOM_DEFAULT, PAGE_ZOOM_MAX, PAGE_ZOOM_MIN, PALETTE_COLORING_BRAND, USERNAME_MAX } from '../../constants'
 import { COMBINE_SVGS } from 'virtual:dsh-claude-style/generated'
 import { createHostToast } from '../../shared/host-toast'
 import { interfaceFontSizePercent } from '../../shared/interface-font-size'
@@ -29,6 +29,7 @@ export function createSettingsGeneralTab(): SettingsTab {
   function paletteName(prefs: Prefs) {
     if (prefs.paletteColors === BRAND_CLAUDE) return copy('brandClaude')
     if (prefs.paletteColors === BRAND_DEEPSEEK) return copy('brandDeepseek')
+    if (prefs.paletteColors === BRAND_MIKU) return copy('brandMiku')
     const name = selectedReaderScheme(prefs)?.name ?? ''
     return name === '' ? copy('paletteCustom') : name
   }
@@ -59,6 +60,15 @@ export function createSettingsGeneralTab(): SettingsTab {
         attributes: { 'data-brand': BRAND_CLAUDE },
         content: [
           React.createElement('span', { key: 'mark', className: 'dsh-claude-brand-card-logo', 'data-brand': BRAND_CLAUDE, 'aria-hidden': 'true' }),
+          React.createElement('span', { key: 'word', className: 'dsh-claude-brand-card-word dsh-claude-masked-word', 'aria-hidden': 'true' }),
+        ],
+      },
+      {
+        value: BRAND_MIKU,
+        label: copy('brandMiku'),
+        attributes: { 'data-brand': BRAND_MIKU },
+        content: [
+          React.createElement('span', { key: 'mark', className: 'dsh-claude-brand-card-logo', 'data-brand': BRAND_MIKU, 'aria-hidden': 'true' }),
           React.createElement('span', { key: 'word', className: 'dsh-claude-brand-card-word dsh-claude-masked-word', 'aria-hidden': 'true' }),
         ],
       },

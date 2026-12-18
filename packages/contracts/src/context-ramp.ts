@@ -25,18 +25,18 @@ export const CONTEXT_RAMP_MODES = [
 ] as const
 export type ContextRampMode = (typeof CONTEXT_RAMP_MODES)[number]
 
-/** Shipped dark-theme ramp stops for the default mode. */
+/** Shipped dark-theme ramp stops for the default Miku stage palette. */
 export const CONTEXT_RAMP_DEFAULT_DARK: readonly ContextRampStop[] = [
-  { at: 40, color: '#6faf73' },
-  { at: 62, color: '#cb936c' },
-  { at: 80, color: '#d5746a' },
+  { at: 40, color: '#39c5bb' },
+  { at: 62, color: '#8b8cf5' },
+  { at: 80, color: '#ff6fa9' },
 ]
 
-/** Shipped light-theme ramp stops for the default mode. */
+/** Shipped light-theme ramp stops for the default Miku stage palette. */
 export const CONTEXT_RAMP_DEFAULT_LIGHT: readonly ContextRampStop[] = [
-  { at: 40, color: '#46784e' },
-  { at: 62, color: '#af784e' },
-  { at: 80, color: '#af514d' },
+  { at: 40, color: '#0f948c' },
+  { at: 62, color: '#6d62d6' },
+  { at: 80, color: '#c51f74' },
 ]
 
 /** Classic blue-yellow-red ramp stops carried over from the retired `ring-band` face. */

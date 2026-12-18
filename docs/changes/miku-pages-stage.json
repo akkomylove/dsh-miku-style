@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "new",
+  "order": 9,
+  "external": true,
+  "zh": "把初音未来主题扩展到会话之外的整座应用，插件管理、插件市场、自动化任务、上下文洞察与代码评审的页面框架、玻璃卡片、分页、搜索框与按钮统一为水青舞台，上下文洞察的图表与热力图改用十色初音数据盘，并保留错误与状态提示的语义色。",
+  "en": "Extend the Hatsune Miku theme across the whole application outside the conversation. Plugin management, the plugin market, automations, context insight and code review share aqua-stage frames, glass cards, tabs, search fields and buttons, and the context-insight charts and heat map read the ten-colour Miku data disk while error and status notices keep their semantic colours."
+}

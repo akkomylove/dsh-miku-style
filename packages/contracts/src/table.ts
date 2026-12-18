@@ -153,6 +153,7 @@ export const HOST_DOM: HostDomEntry[] = [
   { id: 'chat.motion-scope', value: dom.CHAT_MOTION_SCOPE_SELECTOR, probe: { state: 'any', kind: 'none' }, use: 'the chat column while the host animates its own folds, where a process group’s body rolls shut on the host’s clock and the fold glide leaves the closing to it; only the next-input collapse timing sets it, and the lane runs the default timing' },
   { id: 'process.expanded-mode', value: dom.PROCESS_EXPANDED_MODE_ATTRIBUTE, probe: { state: 'any', kind: 'none' }, use: 'on a group root while the tier does not cap the body; the lane\u2019s tiers all cap it' },
   { id: 'process.activity', value: dom.PROCESS_ACTIVITY_SELECTOR, probe: { state: 'conversation', kind: 'selector' }, use: 'a process group\u2019s header control' },
+  { id: 'process.turn-control', value: dom.TURN_PROCESS_CONTROL_SELECTOR, probe: { state: 'conversation', kind: 'selector' }, use: 'a settled turn\u2019s process toggle: its pill carries the elapsed time and opens the process rows' },
   { id: 'chat.turn-attribute', value: dom.CHAT_TURN_ATTRIBUTE, probe: { state: 'conversation', kind: 'attribute' }, use: 'the turn a chat row belongs to' },
   { id: 'chat.user-row', value: dom.FLOW_KIND_ATTRIBUTE, probe: { state: 'conversation', kind: 'attribute' }, use: 'what a flow row is; `user` marks a settled user row' },
   { id: 'chat.user-kind', value: dom.USER_ROW_KIND, probe: { state: 'conversation', kind: 'value' }, use: 'the kind value of a settled user row, whose arrival stands the stream glide down' },

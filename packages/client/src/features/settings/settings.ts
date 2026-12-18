@@ -111,6 +111,12 @@ export function ClaudeStyleSettingsTabStrip(props: { active: SettingsTabId, onPi
   return React.createElement(
     'div',
     { className: 'dsh-claude-settings-strip' },
+    React.createElement(
+      'span',
+      { className: 'dsh-claude-settings-strip-crest', 'aria-hidden': true },
+      React.createElement('span', { className: 'dsh-claude-settings-strip-emblem' }, '39'),
+      React.createElement('span', { className: 'dsh-claude-settings-strip-word' }, 'MIKU'),
+    ),
     React.createElement(ClaudeStyleSegmentGroup, { role: 'tablist', className: 'dsh-claude-settings-tabs' }, buttons),
   )
 }

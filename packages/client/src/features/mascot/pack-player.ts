@@ -5,6 +5,12 @@ import type { createRotation } from './pack-motion'
 import { loadPackSheet } from './pack-sheet'
 import { PACK_SIDE } from './pack-geometry'
 import type { MascotCharacter } from './mascot-player'
+/**
+ * The seated Miku sheets are 480×640: their hip, not the hanging boots, rests
+ * on the composer edge at the 120 px mascot root's foot line. pack.css widens
+ * the crop for these three actions so the boots can hang below the root.
+ */
+const SEATED_MIKU_FIT = 'translate(-1.84px, 36.31px) scale(0.255)'
 /** The decoded-image budget belongs to the active character, not the catalogue. */
 export function packCharacter(pack: Pack, options: PackOptions, unavailable: () => void, rotation: ReturnType<typeof createRotation>): MascotCharacter {
   const motion = makeMotion(pack, options, rotation)
@@ -72,7 +78,9 @@ export function packCharacter(pack: Pack, options: PackOptions, unavailable: () 
       motion, ready, failed: index => failed.has(index), size: options.size, id: pack.id, silence,
       display(index, root, sound, audioClip) {
         playing = index
-        root.style.setProperty('--dsh-claude-pack-fit', images.get(index)!.transform)
+        const action = pack.actions[index]
+        const seated = pack.id === 'miku' && (action.id === 'idle' || action.id === 'sleeping' || action.id === 'waking')
+        root.style.setProperty('--dsh-claude-pack-fit', seated ? SEATED_MIKU_FIT : images.get(index)!.transform)
         root.style.setProperty('--dsh-claude-mascot-sheet', `url("${assetUrl(pack, index)}")`)
         root.setAttribute('data-animation', pack.actions[index].id)
         silence()
