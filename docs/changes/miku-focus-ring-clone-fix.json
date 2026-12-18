@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "fixes",
+  "order": 12,
+  "external": true,
+  "zh": "修复角色包设置控件的键盘焦点轮廓与设置页焦点规则重复导致的 lint 失败，使 master 的 CI 检查通过；角色设置内的焦点轮廓改为紧贴控件的零偏移，其余焦点样式与交互保持不变。",
+  "en": "Fix the duplicated keyboard focus outline between mascot pack settings controls and settings focus rules so the master CI lint check passes. Mascot pack controls now draw a tight zero-offset focus outline while other focus styles and interactions stay unchanged."
+}
