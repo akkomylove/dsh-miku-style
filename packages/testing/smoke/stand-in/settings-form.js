@@ -15,7 +15,7 @@
   }
   var username = CASE === 'markup' ? MARKUP : CASE === 'desktop' ? '' : 'Tester'
   var formListeners = []
-  var formValue = { username: username, collapseFooter: true, homeLayout: CASE === 'studio' ? 'studio' : 'classic', brand: CASE === 'deepy' ? 'off' : undefined }
+  var formValue = { username: username, collapseFooter: true, homeLayout: CASE === 'studio' ? 'studio' : 'classic', brand: CASE === 'deepy' ? 'off' : 'claude' }
   // The crab-states case picks the crab, whose states it walks through; the
   // whalegirl case picks her, whose sheets it reads.
   if (CASE === 'crab-states') formValue.mascot = 'crab'

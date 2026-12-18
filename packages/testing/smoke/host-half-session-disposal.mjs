@@ -7,7 +7,7 @@ import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { ROOT, check } from './shared.mjs'
 
-const DELETE = '/dsh-claude-style/session-delete'
+const DELETE = '/dsh-miku-style/session-delete'
 
 function place(scratchCwd, id) {
   const dir = path.join(scratchCwd, id)

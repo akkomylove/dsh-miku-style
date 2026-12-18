@@ -8,7 +8,7 @@ import { pathToFileURL } from 'node:url'
 import { ROOT, check } from './shared.mjs'
 import { archivedRegistry, place, removeLive } from './host-half-session-disposal.mjs'
 
-const DELETE = '/dsh-claude-style/session-delete'
+const DELETE = '/dsh-miku-style/session-delete'
 
 export async function hostSessionDisposalSharing({ mod, fakeHost, request, browser, scratchHome, scratchCwd }) {
   console.log('\nhost half — shared session disposal state')

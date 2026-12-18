@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "fixes",
+  "order": 13,
+  "external": true,
+  "zh": "修复包名改为 dsh-miku-style 后素材路由与宿主路由不一致的问题，恢复 Deepy、Whalegirl 等内置素材的加载；把冒烟测试中的旧路由前缀、存储目录和样式标签适配到新包名，并让非初音的旧冒烟用例显式使用 Claude 品牌，恢复 master 的冒烟测试。",
+  "en": "Fix the asset route mismatch after the package rename to dsh-miku-style so built-in assets such as Deepy and Whalegirl load again. Update old route prefixes, storage directories and stylesheet tags in the smoke tests to the new package name, and pin legacy non-Miku smoke cases explicitly to the Claude brand so the master smoke suite passes."
+}
