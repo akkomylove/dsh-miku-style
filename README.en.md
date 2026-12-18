@@ -8,6 +8,14 @@ MIKU / 39 · a desktop stage for the electronic diva
 
 </div>
 
+<p align="center">
+  <a href="README.en.md">English</a> · <a href="README.md">简体中文</a> · <a href="docs/MIKU.md">Theme notes and previews</a>
+</p>
+
+<p align="center">
+  <img src="docs/miku/preview-light.png" alt="Hatsune Miku theme · light home" width="100%">
+</p>
+
 This package is a fork of [dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) 0.23.4's MIT-licensed source. It keeps that theme's layout, motion and settings, and adds a Hatsune Miku brand style, palette and chibi mascot. It is a personal fan theme and has no affiliation with or endorsement from Crypton Future Media or DeepSeek.
 
 ## Preview
@@ -28,6 +36,25 @@ This package is a fork of [dsh-claude-style](https://github.com/Nwflower/dsh-cla
 - **Animated chibi Miku mascot** — the composer's top edge shows a frame-by-frame character rigged from the user's pose references. The pack contains 14 actions and 340 frames: idle, dozing and waking use the seated reference with boots dangling and gently swinging; work states all share the desk scene — focused writing (`working`) with a scribbling pen hand and nodding head, chin-on-hand pondering (`thinking`) with a tilted head and thought sparkles, and startled exclamation (`error`, also used for notifications) with raised hands, wide eyes, a sweat drop and a popping exclamation mark; the typing state now also uses desk writing instead of the retired holographic keyboard. Stage song uses the microphone pose with a grooving sway, a light bounce and floating notes; the success finale uses the peace-sign pose with closed-eye cheer, hops and floating hearts and sparkles. Humming, curious head tilt, poke, giggle tickle and dangling drag complete the set. All 30 scenes map onto these 14 actions; while idle she rotates between humming, a curious tilt and a little walk, and while waiting for the reader she tilts her head curiously. Working, thinking, errors, sleep and dragging keep their own poses, and hidden pages or Reduced motion suppress the idle extras.
 - **Existing personalisation remains** — the username `AKKO`, Sodium rendering and the other Claude Style settings continue to work. Claude and DeepSeek styles remain available for switching back.
 - **Turn navigation and auxiliary panels** — the left turn rail becomes a small aqua setlist: resting ticks fade from aqua to ice, the current turn carries an aqua-to-magenta tick and soft glow, and its hover card uses the same marks. Retract, edit, rerun and history buttons become aqua-glass keys while delete keeps the host's error red; rewind and revision-history dialogs, the mascot balance bubble, the character workshop and the studio share the same glass, twin-tail gradient crest and monospaced figures. The inline message editor adds an aqua focus halo and caret with a thin-glass cancel pill and an aqua-gradient save key; revision rows, hover wash and the current-version mark follow the same palette.
+
+## Install
+
+The repository is distributed as GitHub source and is not yet published to npm. Node.js and npm are required:
+
+```bash
+git clone https://github.com/akkomylove/dsh-miku-style.git
+cd dsh-miku-style
+npm install
+npm run build
+```
+
+After the build, install this checkout into your DSH profile with the bundled plugin command. Replace the value after `file:` with the absolute path to the checkout, using `/` as the separator; on Windows, for example, `file:C:/Users/you/dsh-miku-style`. The example `web` can be replaced by your own profile name (the desktop client usually uses `desktop`):
+
+```bash
+dsh plugin --profile web add file:<absolute-path-to-checkout>
+```
+
+Restart DeepSeek Harness, then follow the steps below to open the Hatsune Miku settings and pick the theme style.
 
 ## Use
 

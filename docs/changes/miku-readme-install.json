@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18",
+  "group": "improvements",
+  "order": 10,
+  "external": true,
+  "zh": "完善初音未来主题的公开仓库落地页与安装说明，加入顶部主视觉、语言切换和详细文档入口，补充从源码构建并安装到 DSH profile 的步骤，同时把 package-lock 根包名与版本同步为 dsh-miku-style 0.1.0。",
+  "en": "Improve the public repository landing page and installation guide with a hero preview, language and documentation links, and steps to build from source and install into a DSH profile. Sync the package-lock root name and version to dsh-miku-style 0.1.0."
+}
