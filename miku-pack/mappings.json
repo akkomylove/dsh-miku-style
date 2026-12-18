@@ -1,0 +1,94 @@
+{
+  "idle": [
+    "idle"
+  ],
+  "extra": [
+    "idle-hum",
+    "idle-look",
+    "walk"
+  ],
+  "waiting": [
+    "idle-look"
+  ],
+  "thinking": [
+    "thinking"
+  ],
+  "writing": [
+    "working"
+  ],
+  "preparing": [
+    "idle"
+  ],
+  "read": [
+    "working"
+  ],
+  "write": [
+    "working"
+  ],
+  "edit": [
+    "working"
+  ],
+  "terminal": [
+    "working"
+  ],
+  "search": [
+    "thinking"
+  ],
+  "web": [
+    "idle"
+  ],
+  "tool": [
+    "working"
+  ],
+  "typing": [
+    "working"
+  ],
+  "music": [
+    "music"
+  ],
+  "building": [
+    "working"
+  ],
+  "assisting": [
+    "idle"
+  ],
+  "conducting": [
+    "music"
+  ],
+  "compacting": [
+    "thinking"
+  ],
+  "notification": [
+    "error"
+  ],
+  "happy": [
+    "happy"
+  ],
+  "error": [
+    "error"
+  ],
+  "sleeping": [
+    "sleeping"
+  ],
+  "waking": [
+    "waking"
+  ],
+  "poke-left": [
+    "poke"
+  ],
+  "poke-right": [
+    "poke"
+  ],
+  "tickle": [
+    "tickle"
+  ],
+  "drag": [
+    "drag"
+  ],
+  "landing": [
+    "waking"
+  ],
+  "input": [
+    "idle"
+  ]
+}

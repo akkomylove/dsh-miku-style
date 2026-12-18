@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "animations": [
+    {
+      "id": "idle",
+      "name": "待机 · 坐姿悠然呼吸",
+      "category": "MIKU · 待机",
+      "mode": "loop",
+      "sources": {
+        "webp": "spritesheet/idle.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 640,
+        "columns": 8,
+        "rows": 5,
+        "frameCount": 40,
+        "fps": 10
+      },
+      "still": 0
+    },
+    {
+      "id": "idle-hum",
+      "name": "待机 · 轻哼小曲",
+      "category": "MIKU · 待机",
+      "mode": "loop",
+      "sources": {
+        "webp": "spritesheet/idle-hum.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 4,
+        "frameCount": 32,
+        "fps": 12
+      },
+      "still": 0
+    },
+    {
+      "id": "idle-look",
+      "name": "待机 · 歪头好奇",
+      "category": "MIKU · 待机",
+      "mode": "loop",
+      "sources": {
+        "webp": "spritesheet/idle-look.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 4,
+        "frameCount": 32,
+        "fps": 10
+      },
+      "still": 0
+    },
+    {
+      "id": "thinking",
+      "name": "思考 · 托腮出神",
+      "category": "MIKU · 工作",
+      "mode": "loop",
+      "sources": {
+        "webp": "spritesheet/thinking.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 3,
+        "frameCount": 24,
+        "fps": 10
+      },
+      "still": 0
+    },
+    {
+      "id": "music",
+      "name": "音乐 · 舞台演唱",
+      "category": "MIKU · 舞台",
+      "mode": "loop",
+      "sources": {
+        "webp": "spritesheet/music.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 4,
+        "frameCount": 32,
+        "fps": 12
+      },
+      "still": 0
+    },
+    {
+      "id": "happy",
+      "name": "成功 · 收尾欢呼",
+      "category": "MIKU · 庆祝",
+      "mode": "loop",
+      "sources": {
+        "webp": "spritesheet/happy.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 3,
+        "frameCount": 24,
+        "fps": 12
+      },
+      "still": 0
+    },
+    {
+      "id": "error",
+      "name": "惊叹 · 睁大双眼",
+      "category": "MIKU · 反应",
+      "mode": "loop",
+      "sources": {
+        "webp": "spritesheet/error.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 3,
+        "frameCount": 20,
+        "fps": 12
+      },
+      "still": 0
+    },
+    {
+      "id": "sleeping",
+      "name": "小憩 · 安稳入睡",
+      "category": "MIKU · 状态",
+      "mode": "loop",
+      "sources": {
+        "webp": "spritesheet/sleeping.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 640,
+        "columns": 8,
+        "rows": 3,
+        "frameCount": 24,
+        "fps": 8
+      },
+      "still": 0
+    },
+    {
+      "id": "waking",
+      "name": "醒来 · 睁眼打起精神",
+      "category": "MIKU · 状态",
+      "mode": "once",
+      "sources": {
+        "webp": "spritesheet/waking.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 640,
+        "columns": 8,
+        "rows": 2,
+        "frameCount": 14,
+        "fps": 12
+      },
+      "still": 0
+    },
+    {
+      "id": "poke",
+      "name": "被戳 · 惊了一下",
+      "category": "MIKU · 反应",
+      "mode": "once",
+      "sources": {
+        "webp": "spritesheet/poke.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 2,
+        "frameCount": 14,
+        "fps": 14
+      },
+      "still": 0
+    },
+    {
+      "id": "tickle",
+      "name": "咯吱 · 咯咯笑不停",
+      "category": "MIKU · 反应",
+      "mode": "once",
+      "sources": {
+        "webp": "spritesheet/tickle.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 3,
+        "frameCount": 20,
+        "fps": 14
+      },
+      "still": 0
+    },
+    {
+      "id": "drag",
+      "name": "悬空 · 晃来晃去",
+      "category": "MIKU · 互动",
+      "mode": "loop",
+      "sources": {
+        "webp": "spritesheet/drag.webp"
+      },
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 2,
+        "frameCount": 16,
+        "fps": 12
+      },
+      "still": 0
+    },
+    {
+      "id": "walk",
+      "sources": {
+        "webp": "spritesheet/walk.webp"
+      },
+      "name": "走路 · 轻快巡游",
+      "category": "MIKU · 移动",
+      "mode": "loop",
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 3,
+        "frameCount": 24,
+        "fps": 12
+      },
+      "still": 0
+    },
+    {
+      "id": "working",
+      "sources": {
+        "webp": "spritesheet/working.webp"
+      },
+      "name": "工作 · 伏案书写",
+      "category": "MIKU · 工作",
+      "mode": "loop",
+      "spritesheet": {
+        "frameWidth": 480,
+        "frameHeight": 480,
+        "columns": 8,
+        "rows": 3,
+        "frameCount": 24,
+        "fps": 12
+      },
+      "still": 0
+    }
+  ]
+}

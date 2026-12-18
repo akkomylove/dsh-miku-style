@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HATSUNE MIKU 39">
+  <title>HATSUNE MIKU 39</title>
+  <defs>
+    <linearGradient id="miku-teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39c5bb"/>
+      <stop offset="1" stop-color="#0a7a73"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#miku-teal)" d="M16 12C7 18 2 29 4 44c1 8 4 14 8 17-1-13 3-27 10-39l-6-10Z"/>
+  <path fill="url(#miku-teal)" d="M48 12c9 6 14 17 12 32-1 8-4 14-8 17 1-13-3-27-10-39l6-10Z"/>
+  <path fill="#e12885" d="M11 9c2-4 7-5 10-2-1 4-3 7-7 8-3 0-5-2-3-6Z"/>
+  <path fill="#e12885" d="M53 9c-2-4-7-5-10-2 1 4 3 7 7 8 3 0 5-2 3-6Z"/>
+  <text x="32" y="47" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="37" font-weight="900" letter-spacing="-3" fill="#12282e">39</text>
+</svg>
